@@ -5,7 +5,7 @@ derived results (results/), the figures (figures/) and the AF3 input JSON files
 (inputs/) to the extent they are authored works of the author.
 
 Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0, 2026-12-27.
-업데이트: 2026-12-27 13:47 KST
+업데이트: 2026-12-27 14:00 KST
 
 You are free to:
   • Share — copy and redistribute the material in any medium or format
@@ -38,6 +38,7 @@ Suggested attribution:
   Conjecture #170: a 10-model AlphaFold Server comparison of a native versus
   composition-matched shuffled C-terminal tag on the Aquimonas voraii
   jelly-roll 'socket' A0A1G6YD17, a three-genome cassette synteny, and a Phase 1
-  reproducibility audit." Version 1.0.0, 2026-12-27 (업데이트: 2026-12-27 13:50
-  KST). Local preprint package; ORCID 0009-0007-7658-6561; no DOI assigned
-  (not deposited).
+  reproducibility audit." Version 1.0.0, 2026-12-27 (업데이트: 2026-12-27 14:00
+  KST). Public preprint — GitHub Release v1.0.0; Zenodo v1.0.0 Version DOI
+  10.5281/zenodo.25676541 (Concept DOI 10.5281/zenodo.25676540); ORCID
+  0009-0007-7658-6561.

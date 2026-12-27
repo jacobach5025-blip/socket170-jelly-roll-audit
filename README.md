@@ -1,7 +1,12 @@
-# #170 socket jelly-roll — independent computational preprint package: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the *Aquimonas voraii* socket A0A1G6YD17, a three-genome 3-gene cassette, and a Phase 1 reproducibility audit
+# #170 socket jelly-roll — independent computational preprint package: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the *Aquimonas voraii* socket A0A1G6YD17, a three-genome 3-gene cassette, and a Phase 1 reproducibility audit (public preprint; Zenodo Version DOI 10.5281/zenodo.25676541; Concept DOI 10.5281/zenodo.25676540)
 
-**업데이트: 2026-12-27 13:47 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **Status: local package (not deposited; no DOI assigned)**
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25676541-brightgreen.svg)](https://doi.org/10.5281/zenodo.25676541)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25676540-blue.svg)](https://doi.org/10.5281/zenodo.25676540)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
+
+**업데이트: 2026-12-27 14:00 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **v1.0.0 Version DOI: [10.5281/zenodo.25676541](https://doi.org/10.5281/zenodo.25676541)** · **Concept DOI: [10.5281/zenodo.25676540](https://doi.org/10.5281/zenodo.25676540)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**Status:** public preprint — GitHub [jacobach5025-blip/socket170-jelly-roll-audit](https://github.com/jacobach5025-blip/socket170-jelly-roll-audit) · Release [`v1.0.0`](https://github.com/jacobach5025-blip/socket170-jelly-roll-audit/releases/tag/v1.0.0) · Zenodo record [25676541](https://zenodo.org/records/25676541) (v1.0.0)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf)
 
@@ -68,7 +73,7 @@ It combines:
 | `MANUSCRIPT.md` | Full English manuscript (abstract, methods, results, discussion, limitations, references, Appendix A per-model table, Appendix B verdict, Appendix C glossary) |
 | `MANUSCRIPT_KO.pdf` | Korean manuscript PDF (ReportLab, Noto Sans/Serif KR; cover, document information table, version history, header/footer with `업데이트` stamp, all three figures and tables) |
 | `README.md` | This file |
-| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561) |
+| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561; v1.0.0 Version DOI 10.5281/zenodo.25676541; Concept DOI 10.5281/zenodo.25676540) |
 | `NOTICE.md` | Attribution, AI-collaboration notice, prior-work respect, AF3 terms, what the package does NOT claim |
 | `LICENSE`, `LICENSE-DATA` | MIT (code) · CC BY 4.0 (text, tables, figures) |
 | `terms_of_use.md` | AlphaFold Server Output Terms of Use (verbatim copy) |
@@ -113,4 +118,4 @@ Requirements: Python 3.12, `numpy>=1.24`, `pandas>=2.0`, `matplotlib>=3.7`, `bio
 - Manuscript, derived results, figures and AF3 input JSONs: CC BY 4.0 — `LICENSE-DATA`, except that AlphaFold Server output (and derivatives thereof) remains subject to the AlphaFold Server Output Terms of Use (`terms_of_use.md`).
 - Public database records (NCBI RefSeq, UniProt, AlphaFold DB, PDB) remain subject to their providers' terms. No individual-level human data are involved.
 
-**Suggested citation:** Gilboda (@gilboda1), Ph.D. *An independent computational audit of Claude Conjecture #170: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the Aquimonas voraii jelly-roll "socket" A0A1G6YD17, a three-genome cassette synteny, and a Phase 1 reproducibility audit.* Version 1.0.0, 2026-12-27 (업데이트: 2026-12-27 13:47 KST). Local preprint package; ORCID 0009-0007-7658-6561; no DOI assigned.
+**Suggested citation:** Gilboda (@gilboda1), Ph.D. *An independent computational audit of Claude Conjecture #170: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the Aquimonas voraii jelly-roll "socket" A0A1G6YD17, a three-genome cassette synteny, and a Phase 1 reproducibility audit.* Version 1.0.0, 2026-12-27 (업데이트: 2026-12-27 14:00 KST). Zenodo v1.0.0 Version DOI [10.5281/zenodo.25676541](https://doi.org/10.5281/zenodo.25676541) (Concept DOI [10.5281/zenodo.25676540](https://doi.org/10.5281/zenodo.25676540)); GitHub Release v1.0.0 (<https://github.com/jacobach5025-blip/socket170-jelly-roll-audit/releases/tag/v1.0.0>); ORCID 0009-0007-7658-6561.

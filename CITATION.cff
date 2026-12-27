@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-27 13:47 KST
+# 업데이트: 2026-12-27 14:00 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0, local preprint package, 2026-12-27; no DOI assigned yet) and the prior work it builds on (Claude Conjecture #170, Version 3, 2026-12-17; UniProt; AlphaFold DB v6; NCBI RefSeq)."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; Version DOI 10.5281/zenodo.25676541; Concept DOI 10.5281/zenodo.25676540 — resolves to the latest version; Zenodo record https://zenodo.org/records/25676541; GitHub Release v1.0.0) and the prior work it builds on (Claude Conjecture #170, Version 3, 2026-12-17; UniProt; AlphaFold DB v6; NCBI RefSeq)."
 type: software
 title: "An independent computational audit of Claude Conjecture #170: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the Aquimonas voraii jelly-roll 'socket' A0A1G6YD17, a three-genome cassette synteny, and a Phase 1 reproducibility audit"
 abstract: >-
@@ -68,7 +68,25 @@ keywords:
   - ipTM
   - PAE
   - pLDDT
-# v1.0.0 — local preprint package (publish/socket170-jelly-roll-audit/), 2026-12-27 — no DOI assigned (not deposited)
+# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25676541 — Concept DOI (all versions): 10.5281/zenodo.25676540 — Zenodo record (v1.0.0): https://zenodo.org/records/25676541 — GitHub: https://github.com/jacobach5025-blip/socket170-jelly-roll-audit — Release v1.0.0 (id 499192184): https://github.com/jacobach5025-blip/socket170-jelly-roll-audit/releases/tag/v1.0.0
+doi: "10.5281/zenodo.25676541"
+url: "https://github.com/jacobach5025-blip/socket170-jelly-roll-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25676541"
+    description: "Version DOI of v1.0.0 (this version)"
+  - type: doi
+    value: "10.5281/zenodo.25676540"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+  - type: url
+    value: "https://zenodo.org/records/25676541"
+    description: "Zenodo record (v1.0.0)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/socket170-jelly-roll-audit/releases/tag/v1.0.0"
+    description: "GitHub Release v1.0.0"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/socket170-jelly-roll-audit"
+    description: "GitHub repository"
 # Related records: Claude Conjecture #170 https://conjectures.claude.com/genome-gazing/170
 references:
   - type: article

@@ -1,12 +1,12 @@
 # NOTICE — attribution, AF3 terms, prior-work respect and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-27 13:47 KST**
+**Version 1.0.0 · 업데이트: 2026-12-27 14:00 KST**
 
-> **Status note (업데이트: 2026-12-27 13:47 KST).** This is the **local preprint package** for Claude Conjecture #170 (`publish/socket170-jelly-roll-audit/`; not deposited, no DOI assigned). **Two** AlphaFold Server inputs were executed by the author: (i) `af3_170_A0A1G6YD17_mature_native.json` — mature *Aquimonas voraii* socket A0A1G6YD17 (residues 23–281, 259 aa) × native donor tag `VFADGFEGDAAVP` (13 aa), seed **17002**, 5 models; (ii) `af3_170_A0A1G6YD17_mature_shuffled.json` — same mature socket × composition-matched shuffled tag `GAVDFAPFEDGVA` (13 aa), seed **17003**, 5 models — **10 models in total**. A third prepared input, `af3_170_A0A1G6YD17_full_native.json` (full-length 1–281 socket + native tag, seed 17001), was **not executed**.
+> **Status note (업데이트: 2026-12-27 14:00 KST).** This is the **public preprint package** for Claude Conjecture #170 — GitHub [jacobach5025-blip/socket170-jelly-roll-audit](https://github.com/jacobach5025-blip/socket170-jelly-roll-audit) (Release `v1.0.0`), archived on Zenodo at record [25676541](https://zenodo.org/records/25676541): **Version DOI [10.5281/zenodo.25676541](https://doi.org/10.5281/zenodo.25676541)** (Concept DOI [10.5281/zenodo.25676540](https://doi.org/10.5281/zenodo.25676540)). **Two** AlphaFold Server inputs were executed by the author: (i) `af3_170_A0A1G6YD17_mature_native.json` — mature *Aquimonas voraii* socket A0A1G6YD17 (residues 23–281, 259 aa) × native donor tag `VFADGFEGDAAVP` (13 aa), seed **17002**, 5 models; (ii) `af3_170_A0A1G6YD17_mature_shuffled.json` — same mature socket × composition-matched shuffled tag `GAVDFAPFEDGVA` (13 aa), seed **17003**, 5 models — **10 models in total**. A third prepared input, `af3_170_A0A1G6YD17_full_native.json` (full-length 1–281 socket + native tag, seed 17001), was **not executed**.
 
 ## 1. Scope
 
-This package is the record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #170 (naturally split jelly-roll "socket"; IFxDGFE-like C-terminal tags). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** local package (not deposited; no DOI assigned).
+This package is the record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #170 (naturally split jelly-roll "socket"; IFxDGFE-like C-terminal tags). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** public preprint — GitHub Release `v1.0.0`; Zenodo record [25676541](https://zenodo.org/records/25676541) (v1.0.0 Version DOI [10.5281/zenodo.25676541](https://doi.org/10.5281/zenodo.25676541); Concept DOI [10.5281/zenodo.25676540](https://doi.org/10.5281/zenodo.25676540)).
 
 ## 2. AI collaboration notice
 

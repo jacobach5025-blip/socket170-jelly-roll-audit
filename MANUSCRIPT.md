@@ -2,13 +2,14 @@
 
 **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** 0009-0007-7658-6561
 **Version:** 1.0.0 · **Resource type:** Preprint (computational; not peer reviewed; no wet-lab data)
-**Status:** local preprint package (not deposited; no DOI assigned) · **Data date:** 2026-12-27 (KST)
-**업데이트: 2026-12-27 13:47 KST**
+**DOI:** [10.5281/zenodo.25676541](https://doi.org/10.5281/zenodo.25676541) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25676540](https://doi.org/10.5281/zenodo.25676540); Zenodo record <https://zenodo.org/records/25676541>)
+**Status:** public preprint — GitHub [jacobach5025-blip/socket170-jelly-roll-audit](https://github.com/jacobach5025-blip/socket170-jelly-roll-audit), Release `v1.0.0`; archived on Zenodo · **Data date:** 2026-12-27 (KST)
+**업데이트: 2026-12-27 14:00 KST**
 **Licence:** code MIT (`LICENSE`); manuscript, tables, figures CC BY 4.0 (`LICENSE-DATA`); AF3-derived data under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 
 > **AlphaFold Server Output Terms of Use.** Confidence metrics, PAE-derived statistics, pLDDT values, contacts and RMSDs reported here are derived from AlphaFold Server outputs and remain subject to the AlphaFold Server Output Terms of Use at <https://alphafoldserver.com/output-terms>. No AF3 output coordinates (mmCIF), full-data JSON, PAE matrices or MSAs are redistributed in this package.
 
-> **Honest-scope notice (업데이트: 2026-12-27 13:47 KST).** In the public indexes searched on 2026-12-27 (Zenodo snapshot, GitHub, Europe PMC, OpenAlex, Crossref, PostPrint and cached general web) **no prior dedicated independent audit of Conjecture #170 was found (0 teams)**; this is a statement about those indexes only (X was not searched) and is **not a priority claim**. No wet-lab experiment was performed: **in vitro binding is untested**. AF3 output is a structural-compatibility prediction, not proof of binding or function. The five models of a job share one seed and are **not independent biological replicates**. The shuffled control tag still docks onto the same socket surface patch in **all five** models (**16–22 of 31** reference-pocket residues shared, **51.6–71.0 %**), so **AF3 alone does not establish pocket-position specificity of the native tag**.
+> **Honest-scope notice (업데이트: 2026-12-27 14:00 KST).** In the public indexes searched on 2026-12-27 (Zenodo snapshot, GitHub, Europe PMC, OpenAlex, Crossref, PostPrint and cached general web) **no prior dedicated independent audit of Conjecture #170 was found (0 teams)**; this is a statement about those indexes only (X was not searched) and is **not a priority claim**. No wet-lab experiment was performed: **in vitro binding is untested**. AF3 output is a structural-compatibility prediction, not proof of binding or function. The five models of a job share one seed and are **not independent biological replicates**. The shuffled control tag still docks onto the same socket surface patch in **all five** models (**16–22 of 31** reference-pocket residues shared, **51.6–71.0 %**), so **AF3 alone does not establish pocket-position specificity of the native tag**.
 
 ---
 
@@ -33,8 +34,9 @@
 | Title | An independent computational audit of Claude Conjecture #170: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the *Aquimonas voraii* jelly-roll "socket" A0A1G6YD17, a three-genome cassette synteny, and a Phase 1 reproducibility audit |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) |
-| Status | local preprint package (not deposited; no DOI assigned) |
-| **업데이트** | **업데이트: 2026-12-27 13:47 KST** |
+| DOI | [10.5281/zenodo.25676541](https://doi.org/10.5281/zenodo.25676541) (v1.0.0 Version DOI) · [10.5281/zenodo.25676540](https://doi.org/10.5281/zenodo.25676540) (Concept DOI) |
+| Status | public preprint — GitHub Release `v1.0.0` · Zenodo record 25676541 |
+| **업데이트** | **업데이트: 2026-12-27 14:00 KST** |
 | Data date | 2026-12-27 (KST): AF3 outputs of 2 jobs (10 models), NCBI RefSeq GFF/proteomes, UniProt REST, AlphaFold DB v6, conjecture page JSON |
 | AF3 inputs | 3 job-request JSONs (`inputs/`); executed: `mature_native` (seed 17002) and `mature_shuffled` (seed 17003); prepared but not executed: `full_native` (seed 17001) |
 | Licence | code MIT; text, tables, figures CC BY 4.0; AF3-derived data under AlphaFold Server Output Terms of Use |
@@ -44,7 +46,7 @@
 
 | Version | Date · update | Changes |
 | --- | --- | --- |
-| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 13:47 KST** | First local build of the #170 package: Phase 1 re-verification (`scripts/00_verify_phase1.py` → `results/phase1_verification.json`); AF3 2-run, 10-model recomputation (`scripts/01_analyze_af3_10models.py` → `results/af3_10model_table.csv/.json`, `af3_summary.json`, `verified_numbers.json`); Figures 1–3 (300 dpi PNG + PDF); `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`; local git single commit. |
+| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 14:00 KST** | First build of the #170 package (public GitHub repository + Release `v1.0.0`; Zenodo v1.0.0 Version DOI 10.5281/zenodo.25676541, Concept DOI 10.5281/zenodo.25676540): Phase 1 re-verification (`scripts/00_verify_phase1.py` → `results/phase1_verification.json`); AF3 2-run, 10-model recomputation (`scripts/01_analyze_af3_10models.py` → `results/af3_10model_table.csv/.json`, `af3_summary.json`, `verified_numbers.json`); Figures 1–3 (300 dpi PNG + PDF); `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`; local git single commit. Metadata-only follow-up (업데이트: 2026-12-27 14:00 KST): Zenodo DOI and Release link recorded in `README.md`, `CITATION.cff`, `NOTICE.md`, `MANUSCRIPT.md`, `LICENSE`, `LICENSE-DATA`; scientific text, numbers, scripts, figures and PDF unchanged. |
 
 ---
 
@@ -364,4 +366,4 @@ Additional per-model values: PAE B→A — NAT 4.70, 5.00, 6.00, 6.10, 7.50 Å; 
 
 ---
 
-*업데이트: 2026-12-27 13:47 KST · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 · local preprint package (not deposited; no DOI assigned) · AF3-derived data subject to the AlphaFold Server Output Terms of Use*
+*업데이트: 2026-12-27 14:00 KST · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 · public preprint — GitHub Release v1.0.0 · Zenodo v1.0.0 Version DOI 10.5281/zenodo.25676541 (Concept DOI 10.5281/zenodo.25676540) · AF3-derived data subject to the AlphaFold Server Output Terms of Use*
