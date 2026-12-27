@@ -1,0 +1,850 @@
+{
+ "conjecture": {
+  "id": 170,
+  "version": 3,
+  "status": "conjecture",
+  "released_at": "2026-12-17T16:20:40Z",
+  "content_sha256": "3caf5ce0cc9c141b6f18b68bfadd18cd23b62f4d3d8cc7fa4b92b8a0552595e9",
+  "index_revision": 1797962665,
+  "index_current_version": 3,
+  "index_status": "conjecture",
+  "index_status_changed_at": null,
+  "index_is_work_active": null,
+  "title": "A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins",
+  "url": "https://conjectures.claude.com/genome-gazing/170"
+ },
+ "ahniella_reference_operon": {
+  "span_1based": [
+   538902,
+   542286
+  ],
+  "span_bp": 3385,
+  "expected_span_bp_from_conjecture": 3385,
+  "matches_conjecture_coordinates": true,
+  "genes": [
+   {
+    "protein_id": "WP_146151713.1",
+    "locus_tag": "C7S18_RS01940",
+    "start": 538902,
+    "end": 539768,
+    "strand": "+",
+    "length_aa": 288,
+    "product": "dockerin type I domain-containing protein",
+    "contig": "NZ_CP027860.1"
+   },
+   {
+    "protein_id": "WP_106889956.1",
+    "locus_tag": "C7S18_RS01945",
+    "start": 539786,
+    "end": 540223,
+    "strand": "+",
+    "length_aa": 145,
+    "product": "hypothetical protein",
+    "contig": "NZ_CP027860.1"
+   },
+   {
+    "protein_id": "WP_106889957.1",
+    "locus_tag": "C7S18_RS01950",
+    "start": 540241,
+    "end": 542286,
+    "strand": "+",
+    "length_aa": 681,
+    "product": "hypothetical protein",
+    "contig": "NZ_CP027860.1"
+   }
+  ],
+  "intergenic_gaps_bp": [
+   17,
+   17
+  ]
+ },
+ "three_genome_synteny": {
+  "Ahniella_affigens": {
+   "assembly": "GCF_003015185.1",
+   "contig": "NZ_CP027860.1",
+   "genes": [
+    {
+     "protein_id": "WP_146151713.1",
+     "locus_tag": "C7S18_RS01940",
+     "start": 538902,
+     "end": 539768,
+     "strand": "+",
+     "length_aa": 288,
+     "product": "dockerin type I domain-containing protein",
+     "contig": "NZ_CP027860.1"
+    },
+    {
+     "protein_id": "WP_106889956.1",
+     "locus_tag": "C7S18_RS01945",
+     "start": 539786,
+     "end": 540223,
+     "strand": "+",
+     "length_aa": 145,
+     "product": "hypothetical protein",
+     "contig": "NZ_CP027860.1"
+    },
+    {
+     "protein_id": "WP_106889957.1",
+     "locus_tag": "C7S18_RS01950",
+     "start": 540241,
+     "end": 542286,
+     "strand": "+",
+     "length_aa": 681,
+     "product": "hypothetical protein",
+     "contig": "NZ_CP027860.1"
+    }
+   ],
+   "transcription_order_is_increasing_coordinates": true,
+   "intergenic_gaps_bp": [
+    17,
+    17
+   ]
+  },
+  "Aquimonas_voraii": {
+   "assembly": "GCF_900101825.1",
+   "contig": "NZ_FNAG01000009.1",
+   "genes": [
+    {
+     "protein_id": "WP_143006680.1",
+     "locus_tag": "BLP83_RS13535",
+     "start": 76900,
+     "end": 77745,
+     "strand": "+",
+     "length_aa": 281,
+     "product": "hypothetical protein",
+     "contig": "NZ_FNAG01000009.1"
+    },
+    {
+     "protein_id": "WP_091243787.1",
+     "locus_tag": "BLP83_RS13540",
+     "start": 77765,
+     "end": 78184,
+     "strand": "+",
+     "length_aa": 139,
+     "product": "hypothetical protein",
+     "contig": "NZ_FNAG01000009.1"
+    },
+    {
+     "protein_id": "WP_143006681.1",
+     "locus_tag": "BLP83_RS13545",
+     "start": 78224,
+     "end": 79528,
+     "strand": "+",
+     "length_aa": 434,
+     "product": "hypothetical protein",
+     "contig": "NZ_FNAG01000009.1"
+    }
+   ],
+   "transcription_order_is_increasing_coordinates": true,
+   "intergenic_gaps_bp": [
+    19,
+    39
+   ]
+  },
+  "Chiayiivirga_flava": {
+   "assembly": "GCF_014202825.1",
+   "contig": "NZ_JACHHP010000001.1",
+   "genes": [
+    {
+     "protein_id": "WP_183959838.1",
+     "locus_tag": "HNQ52_RS04230",
+     "start": 1009101,
+     "end": 1009874,
+     "strand": "-",
+     "length_aa": 257,
+     "product": "hypothetical protein",
+     "contig": "NZ_JACHHP010000001.1"
+    },
+    {
+     "protein_id": "WP_183959837.1",
+     "locus_tag": "HNQ52_RS04225",
+     "start": 1008595,
+     "end": 1009077,
+     "strand": "-",
+     "length_aa": 160,
+     "product": "hypothetical protein",
+     "contig": "NZ_JACHHP010000001.1"
+    },
+    {
+     "protein_id": "WP_183959836.1",
+     "locus_tag": "HNQ52_RS04220",
+     "start": 1007307,
+     "end": 1008569,
+     "strand": "-",
+     "length_aa": 420,
+     "product": "hypothetical protein",
+     "contig": "NZ_JACHHP010000001.1"
+    }
+   ],
+   "transcription_order_is_increasing_coordinates": false,
+   "intergenic_gaps_bp": [
+    23,
+    25
+   ]
+  }
+ },
+ "synteny_pairwise_identities_recomputed": {
+  "method": "Biopython PairwiseAligner, mode=local, BLOSUM62, open_gap_score=-10, extend_gap_score=-0.5",
+  "note": "identity_pct_of_columns = identities / alignment columns (gaps included). Absolute percentages are alignment-parameter dependent; Phase 1 audit reported the values stored in phase1_audit_reported below.",
+  "pairs": {
+   "WP_146151713.1__vs__WP_143006680.1": {
+    "score": 342.0,
+    "alignment_columns": 295,
+    "aligned_residue_pairs": 251,
+    "identities": 102,
+    "identity_pct_of_columns": 34.6,
+    "identity_pct_of_pairs": 40.6,
+    "gaps": 44,
+    "gene_role": "socket",
+    "pair": [
+     "Ahniella_affigens",
+     "Aquimonas_voraii"
+    ],
+    "lengths_aa": [
+     288,
+     281
+    ]
+   },
+   "WP_106889956.1__vs__WP_091243787.1": {
+    "score": 69.5,
+    "alignment_columns": 117,
+    "aligned_residue_pairs": 100,
+    "identities": 25,
+    "identity_pct_of_columns": 21.4,
+    "identity_pct_of_pairs": 25.0,
+    "gaps": 17,
+    "gene_role": "partner",
+    "pair": [
+     "Ahniella_affigens",
+     "Aquimonas_voraii"
+    ],
+    "lengths_aa": [
+     145,
+     139
+    ]
+   },
+   "WP_106889957.1__vs__WP_143006681.1": {
+    "score": 338.5,
+    "alignment_columns": 569,
+    "aligned_residue_pairs": 398,
+    "identities": 154,
+    "identity_pct_of_columns": 27.1,
+    "identity_pct_of_pairs": 38.7,
+    "gaps": 171,
+    "gene_role": "large_protein",
+    "pair": [
+     "Ahniella_affigens",
+     "Aquimonas_voraii"
+    ],
+    "lengths_aa": [
+     681,
+     434
+    ]
+   },
+   "WP_146151713.1__vs__WP_183959838.1": {
+    "score": 348.0,
+    "alignment_columns": 277,
+    "aligned_residue_pairs": 238,
+    "identities": 99,
+    "identity_pct_of_columns": 35.7,
+    "identity_pct_of_pairs": 41.6,
+    "gaps": 39,
+    "gene_role": "socket",
+    "pair": [
+     "Ahniella_affigens",
+     "Chiayiivirga_flava"
+    ],
+    "lengths_aa": [
+     288,
+     257
+    ]
+   },
+   "WP_106889956.1__vs__WP_183959837.1": {
+    "score": 30.5,
+    "alignment_columns": 102,
+    "aligned_residue_pairs": 73,
+    "identities": 21,
+    "identity_pct_of_columns": 20.6,
+    "identity_pct_of_pairs": 28.8,
+    "gaps": 29,
+    "gene_role": "partner",
+    "pair": [
+     "Ahniella_affigens",
+     "Chiayiivirga_flava"
+    ],
+    "lengths_aa": [
+     145,
+     160
+    ]
+   },
+   "WP_106889957.1__vs__WP_183959836.1": {
+    "score": 284.0,
+    "alignment_columns": 529,
+    "aligned_residue_pairs": 381,
+    "identities": 124,
+    "identity_pct_of_columns": 23.4,
+    "identity_pct_of_pairs": 32.5,
+    "gaps": 148,
+    "gene_role": "large_protein",
+    "pair": [
+     "Ahniella_affigens",
+     "Chiayiivirga_flava"
+    ],
+    "lengths_aa": [
+     681,
+     420
+    ]
+   },
+   "WP_143006680.1__vs__WP_183959838.1": {
+    "score": 472.0,
+    "alignment_columns": 256,
+    "aligned_residue_pairs": 242,
+    "identities": 107,
+    "identity_pct_of_columns": 41.8,
+    "identity_pct_of_pairs": 44.2,
+    "gaps": 14,
+    "gene_role": "socket",
+    "pair": [
+     "Aquimonas_voraii",
+     "Chiayiivirga_flava"
+    ],
+    "lengths_aa": [
+     281,
+     257
+    ]
+   },
+   "WP_091243787.1__vs__WP_183959837.1": {
+    "score": 141.0,
+    "alignment_columns": 143,
+    "aligned_residue_pairs": 127,
+    "identities": 42,
+    "identity_pct_of_columns": 29.4,
+    "identity_pct_of_pairs": 33.1,
+    "gaps": 16,
+    "gene_role": "partner",
+    "pair": [
+     "Aquimonas_voraii",
+     "Chiayiivirga_flava"
+    ],
+    "lengths_aa": [
+     139,
+     160
+    ]
+   },
+   "WP_143006681.1__vs__WP_183959836.1": {
+    "score": 617.5,
+    "alignment_columns": 457,
+    "aligned_residue_pairs": 376,
+    "identities": 175,
+    "identity_pct_of_columns": 38.3,
+    "identity_pct_of_pairs": 46.5,
+    "gaps": 81,
+    "gene_role": "large_protein",
+    "pair": [
+     "Aquimonas_voraii",
+     "Chiayiivirga_flava"
+    ],
+    "lengths_aa": [
+     434,
+     420
+    ]
+   }
+  }
+ },
+ "phase1_audit_reported_identities": {
+  "socket": {
+   "range_pct": [
+    38.4,
+    43.6
+   ],
+   "pairs": {
+    "Aquimonas-Ahniella": [
+     38.4,
+     263
+    ],
+    "Aquimonas-Chiayiivirga": [
+     43.6,
+     250
+    ]
+   }
+  },
+  "partner": {
+   "range_pct": [
+    21.1,
+    32.1
+   ],
+   "pairs": {
+    "Chiayiivirga-Aquimonas": [
+     32.1,
+     137
+    ],
+    "Chiayiivirga-Ahniella": [
+     21.1,
+     133
+    ],
+    "Aquimonas-Ahniella": [
+     24.6,
+     122
+    ]
+   }
+  },
+  "large_protein": {
+   "range_pct": [
+    32.0,
+    42.2
+   ],
+   "pairs": {
+    "Ahniella-Aquimonas": [
+     39.0,
+     415
+    ],
+    "Ahniella-Chiayiivirga": [
+     32.0,
+     409
+    ],
+    "Aquimonas-Chiayiivirga": [
+     42.2,
+     400
+    ]
+   }
+  }
+ },
+ "c_terminal_tag_counts": {
+  "Ahniella_affigens": {
+   "proteome_size": 4590,
+   "strict7_count": 51,
+   "strict7_unique_proteins": 51,
+   "loose_count": 69,
+   "loose_unique_proteins": 69,
+   "strict_top_motifs": [
+    [
+     "LFANGFE",
+     8
+    ],
+    [
+     "VFRDGFE",
+     5
+    ],
+    [
+     "VFSNGFE",
+     3
+    ],
+    [
+     "LFADGFE",
+     2
+    ],
+    [
+     "LFRNGFE",
+     2
+    ],
+    [
+     "IFLDGFE",
+     2
+    ],
+    [
+     "LFGNGFE",
+     2
+    ],
+    [
+     "LFTNGFE",
+     2
+    ]
+   ],
+   "strict_examples": [
+    {
+     "id": "WP_106889764.1",
+     "motif": "IFIDGFE",
+     "protein_length": 679,
+     "motif_start_1based": 673,
+     "residues_after_motif": 0,
+     "c_terminal_25": "ATISDAQGSGTILDDDNRIFIDGFE"
+    },
+    {
+     "id": "WP_106889783.1",
+     "motif": "LFGDGFE",
+     "protein_length": 122,
+     "motif_start_1based": 116,
+     "residues_after_motif": 0,
+     "c_terminal_25": "IRVTSVSGDLVCAGAIQPLFGDGFE"
+    },
+    {
+     "id": "WP_106890007.1",
+     "motif": "LFADGFE",
+     "protein_length": 436,
+     "motif_start_1based": 430,
+     "residues_after_motif": 0,
+     "c_terminal_25": "TNNSSDVFVDIDSHRLYALFADGFE"
+    },
+    {
+     "id": "WP_106890183.1",
+     "motif": "VFRDGFE",
+     "protein_length": 1207,
+     "motif_start_1based": 1195,
+     "residues_after_motif": 6,
+     "c_terminal_25": "NNVATDGPDRRGVFRDGFEAPPQPP"
+    },
+    {
+     "id": "WP_106890261.1",
+     "motif": "VFINGFE",
+     "protein_length": 822,
+     "motif_start_1based": 816,
+     "residues_after_motif": 0,
+     "c_terminal_25": "DLTGDLYDTYVTPAGVDRVFINGFE"
+    }
+   ]
+  },
+  "Aquimonas_voraii": {
+   "proteome_size": 3565,
+   "strict7_count": 60,
+   "strict7_unique_proteins": 60,
+   "loose_count": 77,
+   "loose_unique_proteins": 77,
+   "strict_top_motifs": [
+    [
+     "VFADGFE",
+     9
+    ],
+    [
+     "LFANGFE",
+     5
+    ],
+    [
+     "IFANGFE",
+     4
+    ],
+    [
+     "VFANGFE",
+     4
+    ],
+    [
+     "IFRNGFE",
+     3
+    ],
+    [
+     "LFRDGFE",
+     3
+    ],
+    [
+     "IFADGFE",
+     3
+    ],
+    [
+     "LFADGFE",
+     3
+    ]
+   ],
+   "strict_examples": [
+    {
+     "id": "WP_091237543.1",
+     "motif": "LFTDGFE",
+     "protein_length": 810,
+     "motif_start_1based": 802,
+     "residues_after_motif": 2,
+     "c_terminal_25": "LEGGGPSCRAQQLPVDLFTDGFELQ"
+    },
+    {
+     "id": "WP_091237659.1",
+     "motif": "VFRNGFE",
+     "protein_length": 410,
+     "motif_start_1based": 402,
+     "residues_after_motif": 2,
+     "c_terminal_25": "RIQQAACFQPVVVPGAVFRNGFEVP"
+    },
+    {
+     "id": "WP_091237837.1",
+     "motif": "IFANGFE",
+     "protein_length": 1104,
+     "motif_start_1based": 1095,
+     "residues_after_motif": 3,
+     "c_terminal_25": "HDGFVIFVSPPLPDAIFANGFETID"
+    },
+    {
+     "id": "WP_091238438.1",
+     "motif": "LFANGFE",
+     "protein_length": 451,
+     "motif_start_1based": 444,
+     "residues_after_motif": 1,
+     "c_terminal_25": "ISGALDIGAYERPIDGFLFANGFEG"
+    },
+    {
+     "id": "WP_091238499.1",
+     "motif": "IFRNGFE",
+     "protein_length": 445,
+     "motif_start_1based": 437,
+     "residues_after_motif": 2,
+     "c_terminal_25": "TDVFYASPLPTPSSEPIFRNGFEPL"
+    }
+   ]
+  },
+  "Chiayiivirga_flava": {
+   "proteome_size": 3281,
+   "strict7_count": 54,
+   "strict7_unique_proteins": 54,
+   "loose_count": 66,
+   "loose_unique_proteins": 66,
+   "strict_top_motifs": [
+    [
+     "IFADGFE",
+     12
+    ],
+    [
+     "LFADGFE",
+     8
+    ],
+    [
+     "VFADGFE",
+     5
+    ],
+    [
+     "IFGDGFE",
+     4
+    ],
+    [
+     "LFGDGFE",
+     4
+    ],
+    [
+     "VFGDGFE",
+     2
+    ],
+    [
+     "LFRDGFE",
+     2
+    ],
+    [
+     "VFDDGFE",
+     2
+    ]
+   ],
+   "strict_examples": [
+    {
+     "id": "WP_183958528.1",
+     "motif": "VFADGFE",
+     "protein_length": 1668,
+     "motif_start_1based": 1662,
+     "residues_after_motif": 0,
+     "c_terminal_25": "GLGVVPVRANVGTAGDGPVFADGFE"
+    },
+    {
+     "id": "WP_183958532.1",
+     "motif": "IFGDGFE",
+     "protein_length": 475,
+     "motif_start_1based": 468,
+     "residues_after_motif": 1,
+     "c_terminal_25": "DGVVACDAGAYEAPQAAIFGDGFED"
+    },
+    {
+     "id": "WP_183958744.1",
+     "motif": "VFGDGFE",
+     "protein_length": 539,
+     "motif_start_1based": 532,
+     "residues_after_motif": 1,
+     "c_terminal_25": "CDAGAVEVGAVPAPFDRVFGDGFED"
+    },
+    {
+     "id": "WP_183958848.1",
+     "motif": "VFADGFE",
+     "protein_length": 371,
+     "motif_start_1based": 364,
+     "residues_after_motif": 1,
+     "c_terminal_25": "IAETYDCVRSSVVPGAGVFADGFEG"
+    },
+    {
+     "id": "WP_183959205.1",
+     "motif": "IFADGFE",
+     "protein_length": 462,
+     "motif_start_1based": 455,
+     "residues_after_motif": 1,
+     "c_terminal_25": "VGNTYDMAVLGLQGDPDIFADGFED"
+    }
+   ]
+  }
+ },
+ "conjecture_reported_tagged_genes": {
+  "value": 87,
+  "organism": "Ahniella affigens",
+  "reason_not_reproduced": "conjecture used a 9-position scoring matrix that was not released; strict 7-mer regex gives 51, loose regex gives 69"
+ },
+ "six_afdb_candidates": {
+  "A0A7C5G353": {
+   "uniprot_entryType": "Inactive",
+   "deleted": true,
+   "inactiveReason": {
+    "inactiveReasonType": "DELETED",
+    "deletedReason": "Not part of a reference proteome"
+   },
+   "organism": "Chromatiales bacterium",
+   "afdb_model": "AF-A0A7C5G353-F1-model_v6.cif",
+   "afdb_length_aa": 496,
+   "afdb_uniprotStart_End": [
+    1,
+    496
+   ],
+   "afdb_ca_mean_plddt": 68.6,
+   "afdb_model_sha256": "239013f6da7bbafa0ab1a0c31e58425b10dcce4c0f0499c7b4d50385ccb4b98b"
+  },
+  "D9PLQ0": {
+   "uniprot_entryType": "Inactive",
+   "deleted": true,
+   "inactiveReason": {
+    "inactiveReasonType": "DELETED",
+    "deletedReason": "Not part of a reference proteome"
+   },
+   "organism": "sediment metagenome",
+   "afdb_model": "AF-D9PLQ0-F1-model_v6.cif",
+   "afdb_length_aa": 267,
+   "afdb_uniprotStart_End": [
+    1,
+    267
+   ],
+   "afdb_ca_mean_plddt": 69.21,
+   "afdb_model_sha256": "1646d50680eb954444a89e01c885d9ea6251f1d1b6ed3097eea329c725b8c4d3"
+  },
+  "A0A0Q9L7W7": {
+   "uniprot_entryType": "Inactive",
+   "deleted": true,
+   "inactiveReason": {
+    "inactiveReasonType": "DELETED",
+    "deletedReason": "Not part of a reference proteome"
+   },
+   "organism": "Arthrobacter sp. Soil736",
+   "afdb_model": "AF-A0A0Q9L7W7-F1-model_v6.cif",
+   "afdb_length_aa": 463,
+   "afdb_uniprotStart_End": [
+    1,
+    463
+   ],
+   "afdb_ca_mean_plddt": 87.38,
+   "afdb_model_sha256": "0b264bc3213ac36666cd983f21f17fde22d05e93c44097f7c05b7aee4f7181be"
+  },
+  "A0A357KMR9": {
+   "uniprot_entryType": "Inactive",
+   "deleted": true,
+   "inactiveReason": {
+    "inactiveReasonType": "DELETED",
+    "deletedReason": "Not part of a reference proteome"
+   },
+   "organism": "Gammaproteobacteria bacterium",
+   "afdb_model": "AF-A0A357KMR9-F1-model_v6.cif",
+   "afdb_length_aa": 428,
+   "afdb_uniprotStart_End": [
+    1,
+    428
+   ],
+   "afdb_ca_mean_plddt": 85.29,
+   "afdb_model_sha256": "4ec8a6fb7d5eb00e0edd1145b05c6530f664bce0cc137cc268a86ca9d1da4fa0"
+  },
+  "A0A1G6YD17": {
+   "uniprot_entryType": "UniProtKB unreviewed (TrEMBL)",
+   "deleted": false,
+   "inactiveReason": null,
+   "organism": "Aquimonas voraii",
+   "afdb_model": "AF-A0A1G6YD17-F1-model_v6.cif",
+   "afdb_length_aa": 281,
+   "afdb_uniprotStart_End": [
+    1,
+    281
+   ],
+   "afdb_ca_mean_plddt": 82.52,
+   "afdb_model_sha256": "0a6a36d7655826ac596d3387e9c390ec8a8af866da141c57e00873cb9fefa14c"
+  },
+  "A0A7W8FZL3": {
+   "uniprot_entryType": "UniProtKB unreviewed (TrEMBL)",
+   "deleted": false,
+   "inactiveReason": null,
+   "organism": "Chiayiivirga flava",
+   "afdb_model": "AF-A0A7W8FZL3-F1-model_v6.cif",
+   "afdb_length_aa": 160,
+   "afdb_uniprotStart_End": [
+    1,
+    160
+   ],
+   "afdb_ca_mean_plddt": 83.24,
+   "afdb_model_sha256": "9d8842d9bf8f799f3feeff8d5a3abcaeb0c6b3866599fae1f4f70a16704f9994"
+  }
+ },
+ "uniprot_deleted_count": 4,
+ "exosortase_H_annotations": {
+  "Ahniella_affigens": [
+   {
+    "id": "WP_106891407.1",
+    "description": "WP_106891407.1 exosortase H [Ahniella affigens]"
+   },
+   {
+    "id": "WP_106893610.1",
+    "description": "WP_106893610.1 exosortase H-associated membrane protein [Ahniella affigens]"
+   }
+  ],
+  "Aquimonas_voraii": [
+   {
+    "id": "WP_091243216.1",
+    "description": "WP_091243216.1 exosortase H [Aquimonas voraii]"
+   },
+   {
+    "id": "WP_091244953.1",
+    "description": "WP_091244953.1 exosortase H-associated membrane protein [Aquimonas voraii]"
+   }
+  ],
+  "Chiayiivirga_flava": [
+   {
+    "id": "WP_183959785.1",
+    "description": "WP_183959785.1 exosortase H [Chiayiivirga flava]"
+   },
+   {
+    "id": "WP_183961242.1",
+    "description": "WP_183961242.1 exosortase H-associated membrane protein [Chiayiivirga flava]"
+   }
+  ]
+ },
+ "af3_inputs_validation": {
+  "files": [
+   {
+    "file": "af3_170_A0A1G6YD17_full_native.json",
+    "job_name": "socket170_A0A1G6YD17_full_native",
+    "seed": "17001",
+    "chain_lengths": [
+     281,
+     13
+    ],
+    "chain1_sha256": "d9d78f9dac52afc1711f99b20e760330636637eddad6c02a6d7f057ffe6d2227",
+    "chain2_sha256": "72978303538e7c234325012d6865b2325070c751a54933d919fe3161484f4daa",
+    "chain2_sequence": "VFADGFEGDAAVP",
+    "chain2_contains_strict_motif": true
+   },
+   {
+    "file": "af3_170_A0A1G6YD17_mature_native.json",
+    "job_name": "socket170_A0A1G6YD17_mature_native",
+    "seed": "17002",
+    "chain_lengths": [
+     259,
+     13
+    ],
+    "chain1_sha256": "1014bfce3ec0c9bf5e90279fb024b524b6fc249895a0ccc84c408a5d5f2bca0f",
+    "chain2_sha256": "72978303538e7c234325012d6865b2325070c751a54933d919fe3161484f4daa",
+    "chain2_sequence": "VFADGFEGDAAVP",
+    "chain2_contains_strict_motif": true
+   },
+   {
+    "file": "af3_170_A0A1G6YD17_mature_shuffled.json",
+    "job_name": "socket170_A0A1G6YD17_mature_shuffled",
+    "seed": "17003",
+    "chain_lengths": [
+     259,
+     13
+    ],
+    "chain1_sha256": "1014bfce3ec0c9bf5e90279fb024b524b6fc249895a0ccc84c408a5d5f2bca0f",
+    "chain2_sha256": "d79136c06168be2f36839de3e57265c86f1795c5378e76586ec14c9e7b682f00",
+    "chain2_sequence": "GAVDFAPFEDGVA",
+    "chain2_contains_strict_motif": false
+   }
+  ],
+  "checks": {
+   "mature_chainA_identical_native_vs_shuffled": true,
+   "tag_composition_identical": true,
+   "tag_shuffle_not_reverse": true,
+   "strict_motif_in_native_only": true,
+   "mature_is_full_1_22_excised": true
+  }
+ },
+ "checks_passed": true
+}

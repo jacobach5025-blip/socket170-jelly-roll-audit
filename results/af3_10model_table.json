@@ -1,0 +1,2915 @@
+{
+ "af3_root": "/workspace/research/socket-170",
+ "job_checks": [
+  {
+   "run": "NAT",
+   "seed": "17002",
+   "job_name": "socket170_A0A1G6YD17_mature_native",
+   "input_file": "af3_170_A0A1G6YD17_mature_native.json",
+   "match": true,
+   "chain_lengths": [
+    259,
+    13
+   ],
+   "tag_sequence": "VFADGFEGDAAVP"
+  },
+  {
+   "run": "SHF",
+   "seed": "17003",
+   "job_name": "socket170_A0A1G6YD17_mature_shuffled",
+   "input_file": "af3_170_A0A1G6YD17_mature_shuffled.json",
+   "match": true,
+   "chain_lengths": [
+    259,
+    13
+   ],
+   "tag_sequence": "GAVDFAPFEDGVA"
+  }
+ ],
+ "models": [
+  {
+   "run": "NAT",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + native tag VFADGFEGDAAVP (13 aa)",
+   "seed": "17002",
+   "model": 0,
+   "tag_sequence": "VFADGFEGDAAVP",
+   "n_total_residues": 272,
+   "iptm": 0.61,
+   "ptm": 0.93,
+   "ranking_score": 0.7,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.61,
+   "chain_iptm_B": 0.61,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 3.2,
+   "pae_min_B_to_A_A": 4.7,
+   "pae_min_crosschain_A": 3.2,
+   "pae_mean_A_to_B_A": 8.27,
+   "pae_mean_B_to_A_A": 16.99,
+   "pae_AB_lt8_pairs": 1700,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.505,
+   "pae_summary_chain_pair_pae_min_A_to_B": 3.22,
+   "pae_summary_chain_pair_pae_min_B_to_A": 4.7,
+   "plddt_socket_ca_mean": 96.98,
+   "plddt_socket_ca_min": 67.77,
+   "plddt_tag_ca_mean": 63.39,
+   "plddt_tag_ca_min": 52.62,
+   "plddt_tag_ca_max": 80.84,
+   "plddt_all_ca_mean": 95.37,
+   "plddt_tag_per_residue": [
+    61.8,
+    64.2,
+    64.9,
+    72.5,
+    71.5,
+    80.8,
+    71.5,
+    58.8,
+    57.8,
+    56.3,
+    52.6,
+    53.6,
+    57.8
+   ],
+   "interface_min_heavy_atom_A": 2.04,
+   "socket_contact_residues_4p5A": 31,
+   "socket_contact_residue_list_mature": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    20,
+    21,
+    22,
+    24,
+    25,
+    29,
+    31,
+    39,
+    40,
+    41,
+    42,
+    50,
+    52,
+    54,
+    55,
+    58,
+    160,
+    172,
+    173,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "socket_contact_residue_list_full": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    42,
+    43,
+    44,
+    46,
+    47,
+    51,
+    53,
+    61,
+    62,
+    63,
+    64,
+    72,
+    74,
+    76,
+    77,
+    80,
+    182,
+    194,
+    195,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "tag_contact_residues_4p5A": 13,
+   "tag_contact_residue_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 3.56,
+    "2": 2.79,
+    "3": 4.32,
+    "4": 2.72,
+    "5": 3.64,
+    "6": 2.04,
+    "7": 3.1,
+    "8": 2.5,
+    "9": 2.62,
+    "10": 3.43,
+    "11": 3.78,
+    "12": 4.13,
+    "13": 2.99
+   },
+   "backbone_hbonds_3p5A": 7,
+   "tag_beta_extended_residues": "7/11",
+   "tag_beta_extended_fraction": 0.636,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -115.8,
+     98.4,
+     false
+    ],
+    "3": [
+     -103.8,
+     115.1,
+     true
+    ],
+    "4": [
+     -126.1,
+     126.3,
+     true
+    ],
+    "5": [
+     -141.2,
+     -164.9,
+     false
+    ],
+    "6": [
+     -131.8,
+     32.1,
+     false
+    ],
+    "7": [
+     -58.3,
+     153.4,
+     true
+    ],
+    "8": [
+     125.5,
+     -174.1,
+     false
+    ],
+    "9": [
+     -90.7,
+     146.1,
+     true
+    ],
+    "10": [
+     -63.2,
+     132.2,
+     true
+    ],
+    "11": [
+     -72.6,
+     141.4,
+     true
+    ],
+    "12": [
+     -77.9,
+     124.2,
+     true
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 31,
+   "pocket_overlap_vs_nat_m0_fraction": 1.0,
+   "pocket_overlap_vs_nat_m0_pct": 100.0,
+   "pocket_jaccard_vs_nat_m0": 1.0,
+   "overlap_with_nat_consensus_pct": 85.7,
+   "overlap_with_shf_consensus_pct": 80.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.0,
+   "tag_pose_rmsd_to_run_m0_A": 0.0,
+   "tag_centroid_shift_to_run_m0_A": 0.0,
+   "full_complex_ca_rmsd_to_run_m0_A": 0.0,
+   "afdb_v6_259CA_rmsd_A": 1.861
+  },
+  {
+   "run": "NAT",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + native tag VFADGFEGDAAVP (13 aa)",
+   "seed": "17002",
+   "model": 1,
+   "tag_sequence": "VFADGFEGDAAVP",
+   "n_total_residues": 272,
+   "iptm": 0.52,
+   "ptm": 0.92,
+   "ranking_score": 0.63,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.52,
+   "chain_iptm_B": 0.52,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 3.5,
+   "pae_min_B_to_A_A": 5.0,
+   "pae_min_crosschain_A": 3.5,
+   "pae_mean_A_to_B_A": 9.44,
+   "pae_mean_B_to_A_A": 19.89,
+   "pae_AB_lt8_pairs": 1609,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.478,
+   "pae_summary_chain_pair_pae_min_A_to_B": 3.46,
+   "pae_summary_chain_pair_pae_min_B_to_A": 4.98,
+   "plddt_socket_ca_mean": 96.85,
+   "plddt_socket_ca_min": 62.87,
+   "plddt_tag_ca_mean": 53.95,
+   "plddt_tag_ca_min": 34.82,
+   "plddt_tag_ca_max": 76.94,
+   "plddt_all_ca_mean": 94.8,
+   "plddt_tag_per_residue": [
+    60.9,
+    61.1,
+    63.6,
+    70.5,
+    68.9,
+    76.9,
+    65.6,
+    47.5,
+    44.3,
+    36.5,
+    35.6,
+    35.2,
+    34.8
+   ],
+   "interface_min_heavy_atom_A": 2.67,
+   "socket_contact_residues_4p5A": 25,
+   "socket_contact_residue_list_mature": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    50,
+    52,
+    54,
+    55,
+    58,
+    61,
+    160,
+    172,
+    173,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "socket_contact_residue_list_full": [
+    24,
+    25,
+    26,
+    29,
+    30,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    72,
+    74,
+    76,
+    77,
+    80,
+    83,
+    182,
+    194,
+    195,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "tag_contact_residues_4p5A": 8,
+   "tag_contact_residue_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 3.15,
+    "2": 2.67,
+    "3": 4.34,
+    "4": 2.82,
+    "5": 3.57,
+    "6": 2.76,
+    "7": 2.82,
+    "8": 3.28,
+    "9": 5.55,
+    "10": 8.11,
+    "11": 5.56,
+    "12": 4.83,
+    "13": 8.66
+   },
+   "backbone_hbonds_3p5A": 9,
+   "tag_beta_extended_residues": "4/11",
+   "tag_beta_extended_fraction": 0.364,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -125.2,
+     134.2,
+     true
+    ],
+    "3": [
+     -140.9,
+     108.8,
+     true
+    ],
+    "4": [
+     -120.6,
+     99.1,
+     false
+    ],
+    "5": [
+     -99.1,
+     -179.6,
+     false
+    ],
+    "6": [
+     -109.1,
+     1.3,
+     false
+    ],
+    "7": [
+     -102.8,
+     144.6,
+     true
+    ],
+    "8": [
+     -60.4,
+     115.9,
+     true
+    ],
+    "9": [
+     -27.0,
+     -70.4,
+     false
+    ],
+    "10": [
+     -133.1,
+     33.2,
+     false
+    ],
+    "11": [
+     -54.6,
+     -54.6,
+     false
+    ],
+    "12": [
+     -120.0,
+     98.3,
+     false
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 22,
+   "pocket_overlap_vs_nat_m0_fraction": 0.7097,
+   "pocket_overlap_vs_nat_m0_pct": 71.0,
+   "pocket_jaccard_vs_nat_m0": 0.647,
+   "overlap_with_nat_consensus_pct": 89.3,
+   "overlap_with_shf_consensus_pct": 92.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.36,
+   "tag_pose_rmsd_to_run_m0_A": 9.88,
+   "tag_centroid_shift_to_run_m0_A": 6.0,
+   "full_complex_ca_rmsd_to_run_m0_A": 2.125,
+   "afdb_v6_259CA_rmsd_A": 1.883
+  },
+  {
+   "run": "NAT",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + native tag VFADGFEGDAAVP (13 aa)",
+   "seed": "17002",
+   "model": 2,
+   "tag_sequence": "VFADGFEGDAAVP",
+   "n_total_residues": 272,
+   "iptm": 0.5,
+   "ptm": 0.92,
+   "ranking_score": 0.61,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.5,
+   "chain_iptm_B": 0.5,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 4.6,
+   "pae_min_B_to_A_A": 6.0,
+   "pae_min_crosschain_A": 4.6,
+   "pae_mean_A_to_B_A": 9.77,
+   "pae_mean_B_to_A_A": 20.15,
+   "pae_AB_lt8_pairs": 1289,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.383,
+   "pae_summary_chain_pair_pae_min_A_to_B": 4.64,
+   "pae_summary_chain_pair_pae_min_B_to_A": 6.03,
+   "plddt_socket_ca_mean": 96.69,
+   "plddt_socket_ca_min": 68.07,
+   "plddt_tag_ca_mean": 52.16,
+   "plddt_tag_ca_min": 36.22,
+   "plddt_tag_ca_max": 69.78,
+   "plddt_all_ca_mean": 94.56,
+   "plddt_tag_per_residue": [
+    64.6,
+    65.4,
+    67.4,
+    69.8,
+    59.2,
+    58.3,
+    53.2,
+    42.3,
+    42.4,
+    41.6,
+    39.5,
+    36.2,
+    38.2
+   ],
+   "interface_min_heavy_atom_A": 1.85,
+   "socket_contact_residues_4p5A": 25,
+   "socket_contact_residue_list_mature": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    20,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    51,
+    52,
+    54,
+    55,
+    58,
+    61,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "socket_contact_residue_list_full": [
+    26,
+    27,
+    29,
+    30,
+    31,
+    42,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    73,
+    74,
+    76,
+    77,
+    80,
+    83,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "tag_contact_residues_4p5A": 11,
+   "tag_contact_residue_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 1.85,
+    "2": 2.88,
+    "3": 2.96,
+    "4": 2.23,
+    "5": 3.07,
+    "6": 3.0,
+    "7": 2.57,
+    "8": 6.0,
+    "9": 3.69,
+    "10": 3.63,
+    "11": 5.1,
+    "12": 2.65,
+    "13": 3.81
+   },
+   "backbone_hbonds_3p5A": 6,
+   "tag_beta_extended_residues": "7/11",
+   "tag_beta_extended_fraction": 0.636,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -121.3,
+     145.7,
+     true
+    ],
+    "3": [
+     -126.1,
+     151.8,
+     true
+    ],
+    "4": [
+     -109.0,
+     141.4,
+     true
+    ],
+    "5": [
+     102.6,
+     177.7,
+     false
+    ],
+    "6": [
+     -88.1,
+     148.0,
+     true
+    ],
+    "7": [
+     -71.4,
+     152.3,
+     true
+    ],
+    "8": [
+     75.5,
+     -87.1,
+     false
+    ],
+    "9": [
+     -143.5,
+     104.3,
+     true
+    ],
+    "10": [
+     -85.6,
+     -11.9,
+     false
+    ],
+    "11": [
+     -80.8,
+     -45.0,
+     false
+    ],
+    "12": [
+     -72.4,
+     122.8,
+     true
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 19,
+   "pocket_overlap_vs_nat_m0_fraction": 0.6129,
+   "pocket_overlap_vs_nat_m0_pct": 61.3,
+   "pocket_jaccard_vs_nat_m0": 0.514,
+   "overlap_with_nat_consensus_pct": 82.1,
+   "overlap_with_shf_consensus_pct": 84.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.44,
+   "tag_pose_rmsd_to_run_m0_A": 22.48,
+   "tag_centroid_shift_to_run_m0_A": 14.27,
+   "full_complex_ca_rmsd_to_run_m0_A": 4.827,
+   "afdb_v6_259CA_rmsd_A": 1.903
+  },
+  {
+   "run": "NAT",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + native tag VFADGFEGDAAVP (13 aa)",
+   "seed": "17002",
+   "model": 3,
+   "tag_sequence": "VFADGFEGDAAVP",
+   "n_total_residues": 272,
+   "iptm": 0.49,
+   "ptm": 0.92,
+   "ranking_score": 0.6,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.49,
+   "chain_iptm_B": 0.49,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 3.9,
+   "pae_min_B_to_A_A": 6.1,
+   "pae_min_crosschain_A": 3.9,
+   "pae_mean_A_to_B_A": 9.53,
+   "pae_mean_B_to_A_A": 20.54,
+   "pae_AB_lt8_pairs": 1413,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.42,
+   "pae_summary_chain_pair_pae_min_A_to_B": 3.86,
+   "pae_summary_chain_pair_pae_min_B_to_A": 6.12,
+   "plddt_socket_ca_mean": 96.54,
+   "plddt_socket_ca_min": 61.07,
+   "plddt_tag_ca_mean": 52.11,
+   "plddt_tag_ca_min": 36.22,
+   "plddt_tag_ca_max": 70.94,
+   "plddt_all_ca_mean": 94.42,
+   "plddt_tag_per_residue": [
+    57.7,
+    58.2,
+    58.8,
+    62.9,
+    63.7,
+    70.9,
+    61.3,
+    46.9,
+    44.9,
+    39.1,
+    38.8,
+    36.2,
+    38.1
+   ],
+   "interface_min_heavy_atom_A": 2.45,
+   "socket_contact_residues_4p5A": 28,
+   "socket_contact_residue_list_mature": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    50,
+    52,
+    54,
+    55,
+    58,
+    61,
+    160,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "socket_contact_residue_list_full": [
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    72,
+    74,
+    76,
+    77,
+    80,
+    83,
+    182,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "tag_contact_residues_4p5A": 11,
+   "tag_contact_residue_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 3.18,
+    "2": 2.93,
+    "3": 3.23,
+    "4": 2.58,
+    "5": 2.88,
+    "6": 3.04,
+    "7": 3.36,
+    "8": 2.45,
+    "9": 4.62,
+    "10": 3.26,
+    "11": 3.8,
+    "12": 4.93,
+    "13": 3.98
+   },
+   "backbone_hbonds_3p5A": 6,
+   "tag_beta_extended_residues": "6/11",
+   "tag_beta_extended_fraction": 0.545,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -79.1,
+     -41.6,
+     false
+    ],
+    "3": [
+     -161.5,
+     155.5,
+     false
+    ],
+    "4": [
+     -158.4,
+     116.6,
+     true
+    ],
+    "5": [
+     66.8,
+     -167.0,
+     false
+    ],
+    "6": [
+     -127.9,
+     18.0,
+     false
+    ],
+    "7": [
+     -109.5,
+     154.4,
+     true
+    ],
+    "8": [
+     78.6,
+     -159.7,
+     false
+    ],
+    "9": [
+     -87.7,
+     171.6,
+     true
+    ],
+    "10": [
+     -64.1,
+     149.9,
+     true
+    ],
+    "11": [
+     -87.6,
+     152.5,
+     true
+    ],
+    "12": [
+     -88.0,
+     129.3,
+     true
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 22,
+   "pocket_overlap_vs_nat_m0_fraction": 0.7097,
+   "pocket_overlap_vs_nat_m0_pct": 71.0,
+   "pocket_jaccard_vs_nat_m0": 0.595,
+   "overlap_with_nat_consensus_pct": 92.9,
+   "overlap_with_shf_consensus_pct": 96.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.398,
+   "tag_pose_rmsd_to_run_m0_A": 13.65,
+   "tag_centroid_shift_to_run_m0_A": 8.43,
+   "full_complex_ca_rmsd_to_run_m0_A": 2.939,
+   "afdb_v6_259CA_rmsd_A": 1.884
+  },
+  {
+   "run": "NAT",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + native tag VFADGFEGDAAVP (13 aa)",
+   "seed": "17002",
+   "model": 4,
+   "tag_sequence": "VFADGFEGDAAVP",
+   "n_total_residues": 272,
+   "iptm": 0.45,
+   "ptm": 0.92,
+   "ranking_score": 0.57,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.45,
+   "chain_iptm_B": 0.45,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 6.0,
+   "pae_min_B_to_A_A": 7.5,
+   "pae_min_crosschain_A": 6.0,
+   "pae_mean_A_to_B_A": 10.95,
+   "pae_mean_B_to_A_A": 21.42,
+   "pae_AB_lt8_pairs": 729,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.217,
+   "pae_summary_chain_pair_pae_min_A_to_B": 6.02,
+   "pae_summary_chain_pair_pae_min_B_to_A": 7.51,
+   "plddt_socket_ca_mean": 96.56,
+   "plddt_socket_ca_min": 64.57,
+   "plddt_tag_ca_mean": 49.33,
+   "plddt_tag_ca_min": 40.12,
+   "plddt_tag_ca_max": 59.48,
+   "plddt_all_ca_mean": 94.3,
+   "plddt_tag_per_residue": [
+    54.3,
+    55.1,
+    59.5,
+    59.3,
+    53.1,
+    54.6,
+    51.3,
+    43.9,
+    47.1,
+    41.4,
+    40.1,
+    41.1,
+    40.5
+   ],
+   "interface_min_heavy_atom_A": 1.62,
+   "socket_contact_residues_4p5A": 22,
+   "socket_contact_residue_list_mature": [
+    4,
+    5,
+    7,
+    8,
+    20,
+    37,
+    39,
+    40,
+    41,
+    42,
+    52,
+    54,
+    55,
+    58,
+    61,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "socket_contact_residue_list_full": [
+    26,
+    27,
+    29,
+    30,
+    42,
+    59,
+    61,
+    62,
+    63,
+    64,
+    74,
+    76,
+    77,
+    80,
+    83,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "tag_contact_residues_4p5A": 11,
+   "tag_contact_residue_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 2.84,
+    "2": 3.08,
+    "3": 2.33,
+    "4": 3.95,
+    "5": 3.22,
+    "6": 2.58,
+    "7": 2.6,
+    "8": 4.5,
+    "9": 2.52,
+    "10": 5.38,
+    "11": 5.79,
+    "12": 1.62,
+    "13": 3.22
+   },
+   "backbone_hbonds_3p5A": 5,
+   "tag_beta_extended_residues": "5/11",
+   "tag_beta_extended_fraction": 0.455,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -76.2,
+     163.9,
+     true
+    ],
+    "3": [
+     -68.1,
+     165.7,
+     true
+    ],
+    "4": [
+     -80.2,
+     36.4,
+     false
+    ],
+    "5": [
+     88.8,
+     -134.6,
+     false
+    ],
+    "6": [
+     -74.1,
+     105.0,
+     true
+    ],
+    "7": [
+     -88.6,
+     142.3,
+     true
+    ],
+    "8": [
+     82.6,
+     5.1,
+     false
+    ],
+    "9": [
+     -60.5,
+     -42.9,
+     false
+    ],
+    "10": [
+     -75.0,
+     -31.7,
+     false
+    ],
+    "11": [
+     -75.0,
+     -22.6,
+     false
+    ],
+    "12": [
+     -114.8,
+     103.7,
+     true
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 19,
+   "pocket_overlap_vs_nat_m0_fraction": 0.6129,
+   "pocket_overlap_vs_nat_m0_pct": 61.3,
+   "pocket_jaccard_vs_nat_m0": 0.559,
+   "overlap_with_nat_consensus_pct": 78.6,
+   "overlap_with_shf_consensus_pct": 80.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.419,
+   "tag_pose_rmsd_to_run_m0_A": 23.75,
+   "tag_centroid_shift_to_run_m0_A": 15.13,
+   "full_complex_ca_rmsd_to_run_m0_A": 5.1,
+   "afdb_v6_259CA_rmsd_A": 1.887
+  },
+  {
+   "run": "SHF",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + composition-matched shuffled tag GAVDFAPFEDGVA (13 aa)",
+   "seed": "17003",
+   "model": 0,
+   "tag_sequence": "GAVDFAPFEDGVA",
+   "n_total_residues": 272,
+   "iptm": 0.5,
+   "ptm": 0.92,
+   "ranking_score": 0.61,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.5,
+   "chain_iptm_B": 0.5,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 5.3,
+   "pae_min_B_to_A_A": 7.0,
+   "pae_min_crosschain_A": 5.3,
+   "pae_mean_A_to_B_A": 9.6,
+   "pae_mean_B_to_A_A": 20.1,
+   "pae_AB_lt8_pairs": 900,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.267,
+   "pae_summary_chain_pair_pae_min_A_to_B": 5.27,
+   "pae_summary_chain_pair_pae_min_B_to_A": 7.01,
+   "plddt_socket_ca_mean": 96.31,
+   "plddt_socket_ca_min": 62.07,
+   "plddt_tag_ca_mean": 51.96,
+   "plddt_tag_ca_min": 42.92,
+   "plddt_tag_ca_max": 61.84,
+   "plddt_all_ca_mean": 94.19,
+   "plddt_tag_per_residue": [
+    42.9,
+    44.7,
+    48.2,
+    50.6,
+    51.1,
+    61.8,
+    61.7,
+    58.8,
+    52.5,
+    53.5,
+    49.4,
+    49.0,
+    51.4
+   ],
+   "interface_min_heavy_atom_A": 2.2,
+   "socket_contact_residues_4p5A": 23,
+   "socket_contact_residue_list_mature": [
+    2,
+    4,
+    7,
+    8,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    52,
+    54,
+    55,
+    58,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    223
+   ],
+   "socket_contact_residue_list_full": [
+    24,
+    26,
+    29,
+    30,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    74,
+    76,
+    77,
+    80,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    245
+   ],
+   "tag_contact_residues_4p5A": 10,
+   "tag_contact_residue_list": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 4.81,
+    "2": 4.45,
+    "3": 2.9,
+    "4": 2.68,
+    "5": 2.64,
+    "6": 4.24,
+    "7": 2.48,
+    "8": 3.06,
+    "9": 4.64,
+    "10": 2.2,
+    "11": 3.24,
+    "12": 3.66,
+    "13": 5.17
+   },
+   "backbone_hbonds_3p5A": 5,
+   "tag_beta_extended_residues": "8/11",
+   "tag_beta_extended_fraction": 0.727,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -74.6,
+     148.9,
+     true
+    ],
+    "3": [
+     -118.9,
+     131.1,
+     true
+    ],
+    "4": [
+     -113.1,
+     146.5,
+     true
+    ],
+    "5": [
+     -126.4,
+     135.1,
+     true
+    ],
+    "6": [
+     -144.0,
+     69.6,
+     false
+    ],
+    "7": [
+     -53.3,
+     -49.2,
+     false
+    ],
+    "8": [
+     -90.8,
+     120.1,
+     true
+    ],
+    "9": [
+     -97.8,
+     119.5,
+     true
+    ],
+    "10": [
+     -79.2,
+     112.0,
+     true
+    ],
+    "11": [
+     -61.7,
+     119.7,
+     true
+    ],
+    "12": [
+     -104.4,
+     -42.0,
+     false
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 18,
+   "pocket_overlap_vs_nat_m0_fraction": 0.5806,
+   "pocket_overlap_vs_nat_m0_pct": 58.1,
+   "pocket_jaccard_vs_nat_m0": 0.5,
+   "overlap_with_nat_consensus_pct": 75.0,
+   "overlap_with_shf_consensus_pct": 88.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.0,
+   "tag_pose_rmsd_to_run_m0_A": 0.0,
+   "tag_centroid_shift_to_run_m0_A": 0.0,
+   "full_complex_ca_rmsd_to_run_m0_A": 0.0,
+   "afdb_v6_259CA_rmsd_A": 1.853
+  },
+  {
+   "run": "SHF",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + composition-matched shuffled tag GAVDFAPFEDGVA (13 aa)",
+   "seed": "17003",
+   "model": 1,
+   "tag_sequence": "GAVDFAPFEDGVA",
+   "n_total_residues": 272,
+   "iptm": 0.49,
+   "ptm": 0.92,
+   "ranking_score": 0.6,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.49,
+   "chain_iptm_B": 0.49,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 5.6,
+   "pae_min_B_to_A_A": 7.3,
+   "pae_min_crosschain_A": 5.6,
+   "pae_mean_A_to_B_A": 9.63,
+   "pae_mean_B_to_A_A": 20.41,
+   "pae_AB_lt8_pairs": 869,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.258,
+   "pae_summary_chain_pair_pae_min_A_to_B": 5.56,
+   "pae_summary_chain_pair_pae_min_B_to_A": 7.32,
+   "plddt_socket_ca_mean": 96.14,
+   "plddt_socket_ca_min": 62.37,
+   "plddt_tag_ca_mean": 49.33,
+   "plddt_tag_ca_min": 40.82,
+   "plddt_tag_ca_max": 58.64,
+   "plddt_all_ca_mean": 93.91,
+   "plddt_tag_per_residue": [
+    40.8,
+    45.0,
+    48.7,
+    48.1,
+    48.9,
+    58.6,
+    54.6,
+    54.9,
+    51.5,
+    49.6,
+    46.2,
+    45.9,
+    48.6
+   ],
+   "interface_min_heavy_atom_A": 2.2,
+   "socket_contact_residues_4p5A": 27,
+   "socket_contact_residue_list_mature": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    38,
+    39,
+    40,
+    41,
+    42,
+    52,
+    54,
+    55,
+    58,
+    61,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    185,
+    223
+   ],
+   "socket_contact_residue_list_full": [
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    60,
+    61,
+    62,
+    63,
+    64,
+    74,
+    76,
+    77,
+    80,
+    83,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    207,
+    245
+   ],
+   "tag_contact_residues_4p5A": 12,
+   "tag_contact_residue_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 2.68,
+    "2": 3.4,
+    "3": 3.17,
+    "4": 2.67,
+    "5": 2.85,
+    "6": 3.42,
+    "7": 3.02,
+    "8": 3.03,
+    "9": 4.88,
+    "10": 2.2,
+    "11": 3.06,
+    "12": 3.57,
+    "13": 4.19
+   },
+   "backbone_hbonds_3p5A": 3,
+   "tag_beta_extended_residues": "7/11",
+   "tag_beta_extended_fraction": 0.636,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -66.1,
+     132.4,
+     true
+    ],
+    "3": [
+     -128.7,
+     119.1,
+     true
+    ],
+    "4": [
+     -110.6,
+     -19.4,
+     false
+    ],
+    "5": [
+     -125.3,
+     167.3,
+     true
+    ],
+    "6": [
+     -58.4,
+     120.4,
+     true
+    ],
+    "7": [
+     -99.9,
+     163.6,
+     true
+    ],
+    "8": [
+     -101.9,
+     100.9,
+     true
+    ],
+    "9": [
+     -150.5,
+     60.6,
+     false
+    ],
+    "10": [
+     -87.8,
+     138.8,
+     true
+    ],
+    "11": [
+     57.1,
+     42.6,
+     false
+    ],
+    "12": [
+     -85.6,
+     -1.3,
+     false
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 21,
+   "pocket_overlap_vs_nat_m0_fraction": 0.6774,
+   "pocket_overlap_vs_nat_m0_pct": 67.7,
+   "pocket_jaccard_vs_nat_m0": 0.568,
+   "overlap_with_nat_consensus_pct": 85.7,
+   "overlap_with_shf_consensus_pct": 96.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.32,
+   "tag_pose_rmsd_to_run_m0_A": 5.33,
+   "tag_centroid_shift_to_run_m0_A": 1.89,
+   "full_complex_ca_rmsd_to_run_m0_A": 1.202,
+   "afdb_v6_259CA_rmsd_A": 1.935
+  },
+  {
+   "run": "SHF",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + composition-matched shuffled tag GAVDFAPFEDGVA (13 aa)",
+   "seed": "17003",
+   "model": 2,
+   "tag_sequence": "GAVDFAPFEDGVA",
+   "n_total_residues": 272,
+   "iptm": 0.47,
+   "ptm": 0.92,
+   "ranking_score": 0.59,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.47,
+   "chain_iptm_B": 0.47,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 5.4,
+   "pae_min_B_to_A_A": 7.3,
+   "pae_min_crosschain_A": 5.4,
+   "pae_mean_A_to_B_A": 9.73,
+   "pae_mean_B_to_A_A": 20.77,
+   "pae_AB_lt8_pairs": 885,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.263,
+   "pae_summary_chain_pair_pae_min_A_to_B": 5.36,
+   "pae_summary_chain_pair_pae_min_B_to_A": 7.28,
+   "plddt_socket_ca_mean": 96.5,
+   "plddt_socket_ca_min": 65.87,
+   "plddt_tag_ca_mean": 49.62,
+   "plddt_tag_ca_min": 38.02,
+   "plddt_tag_ca_max": 62.24,
+   "plddt_all_ca_mean": 94.26,
+   "plddt_tag_per_residue": [
+    38.0,
+    40.2,
+    45.9,
+    50.0,
+    50.8,
+    62.2,
+    57.3,
+    60.9,
+    55.2,
+    51.4,
+    43.1,
+    44.0,
+    46.1
+   ],
+   "interface_min_heavy_atom_A": 2.4,
+   "socket_contact_residues_4p5A": 29,
+   "socket_contact_residue_list_mature": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    52,
+    54,
+    55,
+    58,
+    61,
+    160,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    183,
+    184
+   ],
+   "socket_contact_residue_list_full": [
+    23,
+    24,
+    25,
+    26,
+    29,
+    30,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    74,
+    76,
+    77,
+    80,
+    83,
+    182,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    205,
+    206
+   ],
+   "tag_contact_residues_4p5A": 11,
+   "tag_contact_residue_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 2.74,
+    "2": 2.67,
+    "3": 3.1,
+    "4": 2.98,
+    "5": 2.4,
+    "6": 3.51,
+    "7": 3.71,
+    "8": 2.92,
+    "9": 2.49,
+    "10": 2.95,
+    "11": 6.14,
+    "12": 4.27,
+    "13": 5.44
+   },
+   "backbone_hbonds_3p5A": 2,
+   "tag_beta_extended_residues": "7/11",
+   "tag_beta_extended_fraction": 0.636,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -70.1,
+     139.4,
+     true
+    ],
+    "3": [
+     -80.6,
+     116.5,
+     true
+    ],
+    "4": [
+     -95.7,
+     -15.4,
+     false
+    ],
+    "5": [
+     -119.1,
+     -171.7,
+     false
+    ],
+    "6": [
+     -57.0,
+     131.3,
+     true
+    ],
+    "7": [
+     -78.9,
+     148.6,
+     true
+    ],
+    "8": [
+     -84.2,
+     -36.4,
+     false
+    ],
+    "9": [
+     -106.3,
+     143.2,
+     true
+    ],
+    "10": [
+     -63.6,
+     133.9,
+     true
+    ],
+    "11": [
+     80.7,
+     -5.1,
+     false
+    ],
+    "12": [
+     -110.8,
+     118.0,
+     true
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 22,
+   "pocket_overlap_vs_nat_m0_fraction": 0.7097,
+   "pocket_overlap_vs_nat_m0_pct": 71.0,
+   "pocket_jaccard_vs_nat_m0": 0.579,
+   "overlap_with_nat_consensus_pct": 89.3,
+   "overlap_with_shf_consensus_pct": 100.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.407,
+   "tag_pose_rmsd_to_run_m0_A": 6.0,
+   "tag_centroid_shift_to_run_m0_A": 0.64,
+   "full_complex_ca_rmsd_to_run_m0_A": 1.369,
+   "afdb_v6_259CA_rmsd_A": 1.828
+  },
+  {
+   "run": "SHF",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + composition-matched shuffled tag GAVDFAPFEDGVA (13 aa)",
+   "seed": "17003",
+   "model": 3,
+   "tag_sequence": "GAVDFAPFEDGVA",
+   "n_total_residues": 272,
+   "iptm": 0.46,
+   "ptm": 0.92,
+   "ranking_score": 0.58,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.46,
+   "chain_iptm_B": 0.46,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 5.3,
+   "pae_min_B_to_A_A": 7.1,
+   "pae_min_crosschain_A": 5.3,
+   "pae_mean_A_to_B_A": 9.7,
+   "pae_mean_B_to_A_A": 21.36,
+   "pae_AB_lt8_pairs": 818,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.243,
+   "pae_summary_chain_pair_pae_min_A_to_B": 5.33,
+   "pae_summary_chain_pair_pae_min_B_to_A": 7.11,
+   "plddt_socket_ca_mean": 96.32,
+   "plddt_socket_ca_min": 64.27,
+   "plddt_tag_ca_mean": 47.17,
+   "plddt_tag_ca_min": 32.82,
+   "plddt_tag_ca_max": 61.34,
+   "plddt_all_ca_mean": 93.97,
+   "plddt_tag_per_residue": [
+    32.8,
+    37.4,
+    42.3,
+    47.8,
+    48.8,
+    61.3,
+    55.3,
+    56.6,
+    51.9,
+    47.7,
+    42.2,
+    44.0,
+    45.2
+   ],
+   "interface_min_heavy_atom_A": 2.59,
+   "socket_contact_residues_4p5A": 25,
+   "socket_contact_residue_list_mature": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    20,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    52,
+    54,
+    55,
+    58,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "socket_contact_residue_list_full": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    42,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    74,
+    76,
+    77,
+    80,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "tag_contact_residues_4p5A": 10,
+   "tag_contact_residue_list": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    13
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 6.11,
+    "2": 3.66,
+    "3": 2.59,
+    "4": 3.06,
+    "5": 2.75,
+    "6": 3.36,
+    "7": 3.67,
+    "8": 2.76,
+    "9": 2.65,
+    "10": 2.74,
+    "11": 5.34,
+    "12": 6.27,
+    "13": 4.08
+   },
+   "backbone_hbonds_3p5A": 2,
+   "tag_beta_extended_residues": "3/11",
+   "tag_beta_extended_fraction": 0.273,
+   "tag_backbone_dihedrals": {
+    "2": [
+     61.7,
+     54.2,
+     false
+    ],
+    "3": [
+     54.7,
+     47.8,
+     false
+    ],
+    "4": [
+     -94.1,
+     153.7,
+     true
+    ],
+    "5": [
+     -121.8,
+     139.0,
+     true
+    ],
+    "6": [
+     30.6,
+     84.0,
+     false
+    ],
+    "7": [
+     -76.2,
+     156.0,
+     true
+    ],
+    "8": [
+     -126.7,
+     81.2,
+     false
+    ],
+    "9": [
+     -176.4,
+     54.9,
+     false
+    ],
+    "10": [
+     67.1,
+     33.1,
+     false
+    ],
+    "11": [
+     71.9,
+     41.9,
+     false
+    ],
+    "12": [
+     -71.3,
+     -50.8,
+     false
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 22,
+   "pocket_overlap_vs_nat_m0_fraction": 0.7097,
+   "pocket_overlap_vs_nat_m0_pct": 71.0,
+   "pocket_jaccard_vs_nat_m0": 0.647,
+   "overlap_with_nat_consensus_pct": 85.7,
+   "overlap_with_shf_consensus_pct": 88.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.326,
+   "tag_pose_rmsd_to_run_m0_A": 6.64,
+   "tag_centroid_shift_to_run_m0_A": 0.88,
+   "full_complex_ca_rmsd_to_run_m0_A": 1.484,
+   "afdb_v6_259CA_rmsd_A": 1.859
+  },
+  {
+   "run": "SHF",
+   "run_label": "mature socket A0A1G6YD17 (23-281, 259 aa) + composition-matched shuffled tag GAVDFAPFEDGVA (13 aa)",
+   "seed": "17003",
+   "model": 4,
+   "tag_sequence": "GAVDFAPFEDGVA",
+   "n_total_residues": 272,
+   "iptm": 0.39,
+   "ptm": 0.92,
+   "ranking_score": 0.52,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.05,
+   "chain_iptm_A": 0.39,
+   "chain_iptm_B": 0.39,
+   "chain_ptm_A": 0.94,
+   "chain_ptm_B": 0.01,
+   "pae_min_A_to_B_A": 5.3,
+   "pae_min_B_to_A_A": 9.2,
+   "pae_min_crosschain_A": 5.3,
+   "pae_mean_A_to_B_A": 12.23,
+   "pae_mean_B_to_A_A": 22.67,
+   "pae_AB_lt8_pairs": 245,
+   "pae_AB_pairs_total": 3367,
+   "pae_AB_lt8_fraction": 0.073,
+   "pae_summary_chain_pair_pae_min_A_to_B": 5.25,
+   "pae_summary_chain_pair_pae_min_B_to_A": 9.23,
+   "plddt_socket_ca_mean": 96.07,
+   "plddt_socket_ca_min": 62.77,
+   "plddt_tag_ca_mean": 44.41,
+   "plddt_tag_ca_min": 36.42,
+   "plddt_tag_ca_max": 54.94,
+   "plddt_all_ca_mean": 93.6,
+   "plddt_tag_per_residue": [
+    36.4,
+    39.2,
+    39.8,
+    47.4,
+    46.9,
+    54.9,
+    48.4,
+    44.9,
+    42.5,
+    44.0,
+    42.3,
+    40.8,
+    49.8
+   ],
+   "interface_min_heavy_atom_A": 2.31,
+   "socket_contact_residues_4p5A": 21,
+   "socket_contact_residue_list_mature": [
+    7,
+    8,
+    37,
+    39,
+    40,
+    41,
+    42,
+    52,
+    54,
+    55,
+    58,
+    61,
+    172,
+    173,
+    174,
+    175,
+    177,
+    178,
+    179,
+    180,
+    183
+   ],
+   "socket_contact_residue_list_full": [
+    29,
+    30,
+    59,
+    61,
+    62,
+    63,
+    64,
+    74,
+    76,
+    77,
+    80,
+    83,
+    194,
+    195,
+    196,
+    197,
+    199,
+    200,
+    201,
+    202,
+    205
+   ],
+   "tag_contact_residues_4p5A": 11,
+   "tag_contact_residue_list": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "tag_min_distance_per_residue_A": {
+    "1": 3.81,
+    "2": 4.51,
+    "3": 4.93,
+    "4": 2.31,
+    "5": 2.62,
+    "6": 4.16,
+    "7": 3.54,
+    "8": 2.54,
+    "9": 3.43,
+    "10": 2.99,
+    "11": 2.87,
+    "12": 3.05,
+    "13": 3.77
+   },
+   "backbone_hbonds_3p5A": 2,
+   "tag_beta_extended_residues": "8/11",
+   "tag_beta_extended_fraction": 0.727,
+   "tag_backbone_dihedrals": {
+    "2": [
+     -69.7,
+     150.1,
+     true
+    ],
+    "3": [
+     -91.5,
+     110.7,
+     true
+    ],
+    "4": [
+     -81.7,
+     159.6,
+     true
+    ],
+    "5": [
+     71.1,
+     57.5,
+     false
+    ],
+    "6": [
+     -81.0,
+     157.7,
+     true
+    ],
+    "7": [
+     -72.4,
+     172.0,
+     true
+    ],
+    "8": [
+     -52.3,
+     137.6,
+     true
+    ],
+    "9": [
+     -112.3,
+     129.2,
+     true
+    ],
+    "10": [
+     -86.4,
+     15.7,
+     false
+    ],
+    "11": [
+     -79.5,
+     176.7,
+     true
+    ],
+    "12": [
+     -99.1,
+     7.6,
+     false
+    ]
+   },
+   "pocket_overlap_vs_nat_m0_count": 16,
+   "pocket_overlap_vs_nat_m0_fraction": 0.5161,
+   "pocket_overlap_vs_nat_m0_pct": 51.6,
+   "pocket_jaccard_vs_nat_m0": 0.444,
+   "overlap_with_nat_consensus_pct": 67.9,
+   "overlap_with_shf_consensus_pct": 80.0,
+   "socket_ca_rmsd_to_run_m0_A": 0.304,
+   "tag_pose_rmsd_to_run_m0_A": 18.15,
+   "tag_centroid_shift_to_run_m0_A": 1.42,
+   "full_complex_ca_rmsd_to_run_m0_A": 3.978,
+   "afdb_v6_259CA_rmsd_A": 1.899
+  }
+ ],
+ "reference_pocket_nat_m0": {
+  "mature": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   20,
+   21,
+   22,
+   24,
+   25,
+   29,
+   31,
+   39,
+   40,
+   41,
+   42,
+   50,
+   52,
+   54,
+   55,
+   58,
+   160,
+   172,
+   173,
+   175,
+   176,
+   177,
+   178,
+   179
+  ],
+  "full": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   42,
+   43,
+   44,
+   46,
+   47,
+   51,
+   53,
+   61,
+   62,
+   63,
+   64,
+   72,
+   74,
+   76,
+   77,
+   80,
+   182,
+   194,
+   195,
+   197,
+   198,
+   199,
+   200,
+   201
+  ],
+  "size": 31
+ },
+ "pocket_overlap_matrices": {
+  "note": "rows = NAT model i, cols = SHF model j; count = |pocket_NAT_i & pocket_SHF_j|",
+  "NAT_x_SHF_count": [
+   [
+    18,
+    21,
+    22,
+    22,
+    16
+   ],
+   [
+    20,
+    22,
+    24,
+    21,
+    18
+   ],
+   [
+    20,
+    21,
+    21,
+    22,
+    18
+   ],
+   [
+    21,
+    23,
+    25,
+    22,
+    19
+   ],
+   [
+    19,
+    20,
+    20,
+    21,
+    18
+   ]
+  ],
+  "NAT_x_SHF_fraction_of_NAT_i": [
+   [
+    0.5806,
+    0.6774,
+    0.7097,
+    0.7097,
+    0.5161
+   ],
+   [
+    0.8,
+    0.88,
+    0.96,
+    0.84,
+    0.72
+   ],
+   [
+    0.8,
+    0.84,
+    0.84,
+    0.88,
+    0.72
+   ],
+   [
+    0.75,
+    0.8214,
+    0.8929,
+    0.7857,
+    0.6786
+   ],
+   [
+    0.8636,
+    0.9091,
+    0.9091,
+    0.9545,
+    0.8182
+   ]
+  ],
+  "NAT_x_SHF_fraction_of_NAT_i_pct": [
+   [
+    58.1,
+    67.7,
+    71.0,
+    71.0,
+    51.6
+   ],
+   [
+    80.0,
+    88.0,
+    96.0,
+    84.0,
+    72.0
+   ],
+   [
+    80.0,
+    84.0,
+    84.0,
+    88.0,
+    72.0
+   ],
+   [
+    75.0,
+    82.1,
+    89.3,
+    78.6,
+    67.9
+   ],
+   [
+    86.4,
+    90.9,
+    90.9,
+    95.5,
+    81.8
+   ]
+  ],
+  "NAT_x_SHF_jaccard": [
+   [
+    0.5,
+    0.568,
+    0.579,
+    0.647,
+    0.444
+   ],
+   [
+    0.714,
+    0.733,
+    0.8,
+    0.724,
+    0.643
+   ],
+   [
+    0.714,
+    0.677,
+    0.636,
+    0.786,
+    0.643
+   ],
+   [
+    0.7,
+    0.719,
+    0.781,
+    0.71,
+    0.633
+   ],
+   [
+    0.731,
+    0.69,
+    0.645,
+    0.808,
+    0.72
+   ]
+  ],
+  "NAT_within_count": [
+   [
+    31,
+    22,
+    19,
+    22,
+    19
+   ],
+   [
+    22,
+    25,
+    20,
+    25,
+    19
+   ],
+   [
+    19,
+    20,
+    25,
+    22,
+    22
+   ],
+   [
+    22,
+    25,
+    22,
+    28,
+    20
+   ],
+   [
+    19,
+    19,
+    22,
+    20,
+    22
+   ]
+  ],
+  "SHF_within_count": [
+   [
+    23,
+    22,
+    22,
+    21,
+    18
+   ],
+   [
+    22,
+    27,
+    24,
+    22,
+    19
+   ],
+   [
+    22,
+    24,
+    29,
+    23,
+    21
+   ],
+   [
+    21,
+    22,
+    23,
+    25,
+    17
+   ],
+   [
+    18,
+    19,
+    21,
+    17,
+    21
+   ]
+  ]
+ },
+ "consensus_pockets": {
+  "NAT_ge3_5": {
+   "mature": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    20,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    50,
+    52,
+    54,
+    55,
+    58,
+    61,
+    160,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "full": [
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    42,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    72,
+    74,
+    76,
+    77,
+    80,
+    83,
+    182,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201
+   ],
+   "size": 28
+  },
+  "SHF_ge3_5": {
+   "mature": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    52,
+    54,
+    55,
+    58,
+    61,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180
+   ],
+   "full": [
+    24,
+    25,
+    26,
+    29,
+    30,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    74,
+    76,
+    77,
+    80,
+    83,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202
+   ],
+   "size": 25
+  },
+  "contact_frequency_mature_NAT": {
+   "23": 1,
+   "24": 3,
+   "25": 3,
+   "26": 5,
+   "27": 3,
+   "28": 1,
+   "29": 5,
+   "30": 5,
+   "31": 2,
+   "42": 3,
+   "43": 1,
+   "44": 1,
+   "46": 1,
+   "47": 1,
+   "51": 1,
+   "53": 1,
+   "59": 4,
+   "60": 3,
+   "61": 5,
+   "62": 5,
+   "63": 5,
+   "64": 5,
+   "72": 3,
+   "73": 1,
+   "74": 5,
+   "76": 5,
+   "77": 5,
+   "80": 5,
+   "83": 4,
+   "182": 3,
+   "194": 3,
+   "195": 5,
+   "196": 3,
+   "197": 5,
+   "198": 5,
+   "199": 5,
+   "200": 5,
+   "201": 5
+  },
+  "contact_frequency_mature_SHF": {
+   "23": 2,
+   "24": 4,
+   "25": 3,
+   "26": 4,
+   "27": 2,
+   "29": 5,
+   "30": 5,
+   "42": 1,
+   "59": 4,
+   "60": 4,
+   "61": 5,
+   "62": 5,
+   "63": 5,
+   "64": 5,
+   "74": 5,
+   "76": 5,
+   "77": 5,
+   "80": 5,
+   "83": 3,
+   "182": 1,
+   "194": 3,
+   "195": 5,
+   "196": 5,
+   "197": 5,
+   "198": 4,
+   "199": 5,
+   "200": 5,
+   "201": 5,
+   "202": 4,
+   "205": 2,
+   "206": 1,
+   "207": 1,
+   "245": 2
+  }
+ },
+ "kabsch": {
+  "within_run_full_complex_272CA_RMSD_A": {
+   "NAT": [
+    [
+     0.0,
+     2.125,
+     4.827,
+     2.939,
+     5.1
+    ],
+    [
+     2.125,
+     0.0,
+     3.693,
+     1.979,
+     3.864
+    ],
+    [
+     4.827,
+     3.693,
+     0.0,
+     2.642,
+     0.839
+    ],
+    [
+     2.939,
+     1.979,
+     2.642,
+     0.0,
+     2.891
+    ],
+    [
+     5.1,
+     3.864,
+     0.839,
+     2.891,
+     0.0
+    ]
+   ],
+   "SHF": [
+    [
+     0.0,
+     1.202,
+     1.369,
+     1.484,
+     3.978
+    ],
+    [
+     1.202,
+     0.0,
+     1.043,
+     1.251,
+     3.401
+    ],
+    [
+     1.369,
+     1.043,
+     0.0,
+     0.808,
+     3.194
+    ],
+    [
+     1.484,
+     1.251,
+     0.808,
+     0.0,
+     3.024
+    ],
+    [
+     3.978,
+     3.401,
+     3.194,
+     3.024,
+     0.0
+    ]
+   ]
+  },
+  "within_run_socket_259CA_RMSD_A": {
+   "NAT": [
+    [
+     0.0,
+     0.36,
+     0.44,
+     0.398,
+     0.419
+    ],
+    [
+     0.36,
+     0.0,
+     0.28,
+     0.312,
+     0.327
+    ],
+    [
+     0.44,
+     0.28,
+     0.0,
+     0.333,
+     0.326
+    ],
+    [
+     0.398,
+     0.312,
+     0.333,
+     0.0,
+     0.412
+    ],
+    [
+     0.419,
+     0.327,
+     0.326,
+     0.412,
+     0.0
+    ]
+   ],
+   "SHF": [
+    [
+     0.0,
+     0.32,
+     0.407,
+     0.326,
+     0.304
+    ],
+    [
+     0.32,
+     0.0,
+     0.551,
+     0.417,
+     0.342
+    ],
+    [
+     0.407,
+     0.551,
+     0.0,
+     0.413,
+     0.504
+    ],
+    [
+     0.326,
+     0.417,
+     0.413,
+     0.0,
+     0.29
+    ],
+    [
+     0.304,
+     0.342,
+     0.504,
+     0.29,
+     0.0
+    ]
+   ]
+  },
+  "tag_pose_NAT_i_vs_SHF_j_after_socket_align_A": [
+   [
+    11.5,
+    11.65,
+    12.78,
+    12.76,
+    22.03
+   ],
+   [
+    8.63,
+    8.64,
+    8.72,
+    8.67,
+    16.59
+   ],
+   [
+    18.58,
+    16.33,
+    14.58,
+    13.88,
+    8.19
+   ],
+   [
+    12.36,
+    11.89,
+    9.51,
+    8.48,
+    13.49
+   ],
+   [
+    19.08,
+    16.88,
+    15.06,
+    14.46,
+    6.96
+   ]
+  ]
+ },
+ "template_hits": {
+  "NAT": {
+   "chain_a": [
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_native_template_hit_0_chains_a.cif",
+     "pdb_entry": "2Y3N",
+     "n_query_residues": 63
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_native_template_hit_1_chains_a.cif",
+     "pdb_entry": "1DAQ",
+     "n_query_residues": 58
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_native_template_hit_2_chains_a.cif",
+     "pdb_entry": "2MTE",
+     "n_query_residues": 57
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_native_template_hit_3_chains_a.cif",
+     "pdb_entry": "2CCL",
+     "n_query_residues": 55
+    }
+   ],
+   "chain_b": [
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_native_template_hit_0_chains_b.cif",
+     "pdb_entry": "6CGR",
+     "n_query_residues": 12
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_native_template_hit_1_chains_b.cif",
+     "pdb_entry": "1RM8",
+     "n_query_residues": 10
+    }
+   ]
+  },
+  "SHF": {
+   "chain_a": [
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_shuffled_template_hit_0_chains_a.cif",
+     "pdb_entry": "2Y3N",
+     "n_query_residues": 63
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_shuffled_template_hit_1_chains_a.cif",
+     "pdb_entry": "1DAQ",
+     "n_query_residues": 58
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_shuffled_template_hit_2_chains_a.cif",
+     "pdb_entry": "2MTE",
+     "n_query_residues": 57
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_shuffled_template_hit_3_chains_a.cif",
+     "pdb_entry": "2CCL",
+     "n_query_residues": 55
+    }
+   ],
+   "chain_b": [
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_shuffled_template_hit_0_chains_b.cif",
+     "pdb_entry": "1D5W",
+     "n_query_residues": 12
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_shuffled_template_hit_1_chains_b.cif",
+     "pdb_entry": "5NKZ",
+     "n_query_residues": 12
+    },
+    {
+     "template_file": "fold_socket170_a0a1g6yd17_mature_shuffled_template_hit_2_chains_b.cif",
+     "pdb_entry": "2MXZ",
+     "n_query_residues": 10
+    }
+   ]
+  }
+ },
+ "afdb_v6_comparison": {
+  "reference": "raw/afdb/AF-A0A1G6YD17-F1-model_v6.cif (full-length 1-281; AF3 chain A mature 1-259 matched to 23-281)",
+  "per_model": {
+   "NAT0": {
+    "rmsd_259CA_A": 1.861,
+    "max_dev_A": 13.69,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "NAT1": {
+    "rmsd_259CA_A": 1.883,
+    "max_dev_A": 13.66,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "NAT2": {
+    "rmsd_259CA_A": 1.903,
+    "max_dev_A": 13.6,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "NAT3": {
+    "rmsd_259CA_A": 1.884,
+    "max_dev_A": 13.63,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "NAT4": {
+    "rmsd_259CA_A": 1.887,
+    "max_dev_A": 13.98,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "SHF0": {
+    "rmsd_259CA_A": 1.853,
+    "max_dev_A": 13.69,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "SHF1": {
+    "rmsd_259CA_A": 1.935,
+    "max_dev_A": 13.6,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "SHF2": {
+    "rmsd_259CA_A": 1.828,
+    "max_dev_A": 13.65,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "SHF3": {
+    "rmsd_259CA_A": 1.859,
+    "max_dev_A": 13.88,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   },
+   "SHF4": {
+    "rmsd_259CA_A": 1.899,
+    "max_dev_A": 13.74,
+    "argmax_mature_res": 259,
+    "argmax_full_res": 281
+   }
+  },
+  "rmsd_range_A": [
+   1.828,
+   1.935
+  ],
+  "max_dev_range_A": [
+   13.6,
+   13.98
+  ]
+ }
+}

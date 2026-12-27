@@ -1,0 +1,97 @@
+# 업데이트: 2026-12-27 13:47 KST
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0, local preprint package, 2026-12-27; no DOI assigned yet) and the prior work it builds on (Claude Conjecture #170, Version 3, 2026-12-17; UniProt; AlphaFold DB v6; NCBI RefSeq)."
+type: software
+title: "An independent computational audit of Claude Conjecture #170: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the Aquimonas voraii jelly-roll 'socket' A0A1G6YD17, a three-genome cassette synteny, and a Phase 1 reproducibility audit"
+abstract: >-
+  Independent computational audit of Claude Conjecture #170 (naturally split jelly-roll
+  "socket" with IFxDGFE-like C-terminal tags). Phase 1 re-verification: the Ahniella affigens
+  reference operon (GCF_003015185.1 / NZ_CP027860.1) spans 538,902-542,286 = 3,385 bp with
+  three genes in the same orientation (WP_146151713.1 dockerin-type-I socket 288 aa;
+  WP_106889956.1 DUF4189 partner 145 aa; WP_106889957.1 large ASH-domain protein 681 aa;
+  gaps 17 + 17 bp). The same 3-gene cassette is present in Aquimonas voraii
+  (GCF_900101825.1; 281/139/434 aa; gaps 19 + 39 bp) and Chiayiivirga flava
+  (GCF_014202825.1; 257/160/420 aa, minus strand; gaps 23 + 25 bp). Of six AlphaFold DB
+  accessions cited by the conjecture, 4/6 are Inactive/DELETED in UniProt (A0A7C5G353,
+  D9PLQ0, A0A0Q9L7W7, A0A357KMR9; "Not part of a reference proteome") but their AFDB v6
+  mmCIF models remain available (lengths 496/267/463/428 aa; mean CA pLDDT 68.6/69.2/87.4/
+  85.3). The conjecture's "87 tagged genes" in A. affigens is not reproduced: strict 7-mer
+  [ILVMF]F.[DN]G[FY]E gives 51 and loose F..G[FY][ED] gives 69 (the 9-position scoring matrix
+  was not released; reproducibility gap). A. voraii 60/77, C. flava 54/66; exosortase H is
+  annotated in all three genomes. Phase 2: two AlphaFold Server jobs x 5 models = 10 models
+  on the mature socket A0A1G6YD17 (23-281, 259 aa): NAT (native tag VFADGFEGDAAVP, 13 aa,
+  seed 17002) vs SHF (composition-matched shuffled tag GAVDFAPFEDGVA, seed 17003). A third
+  input (full-length 1-281 + native tag, seed 17001) was prepared but not executed. NAT
+  shows a modest, consistent confidence edge: ipTM 0.45-0.61 (mean 0.514) vs 0.39-0.50
+  (mean 0.462), higher in 5/5 model pairs (mean delta +0.052; m0 0.61 vs 0.50); tag pLDDT
+  49.33-63.39 (mean 54.19) vs 44.41-51.96 (mean 48.50), higher in 5/5 (mean +5.69);
+  cross-chain PAE minimum A->B 3.20-6.00 A (mean 4.24) vs 5.30-5.60 A (mean 5.38), lower in
+  4/5 (mean -1.14 A; NAT m4 = 6.00 A is the exception); backbone H-bond proxy 5-9 vs 2-5
+  (5/5 higher). Socket pLDDT 96.07-96.98 and pTM 0.92-0.93 are uniform. CRITICAL
+  SELF-FALSIFICATION: the shuffled tag still docks onto the same socket surface patch in
+  all five models - 16-22 of the 31-residue NAT m0 reference pocket shared (51.6-71.0 %;
+  18/21/22/22/16), Jaccard 0.444-0.808, comparable to the within-native overlap
+  (19-22 of 31; 61.3-71.0 %) - so AF3 alone does not establish pocket-position specificity.
+  Tag poses do not converge (socket-aligned tag CA pose RMSD to run m0 0-23.8 A NAT,
+  0-18.2 A SHF; cross-run 7.0-22.0 A). Template hits were present for both tag chains
+  (NAT 6CGR/1RM8; SHF 1D5W/5NKZ/2MXZ; socket 2Y3N/1DAQ/2MTE/2CCL), so the test is not a
+  symmetric de novo docking experiment. Scoped prior-audit ledger: 0 dedicated prior audits
+  in the searched public indexes (Zenodo snapshot, GitHub, Europe PMC, OpenAlex, Crossref,
+  PostPrint, cached web; X not searched) - not a priority claim. NOT claimed: binding,
+  affinity or function (in vitro binding untested); AF3 confidence as specificity evidence;
+  reproduction of the conjecture's genome-wide GTDB statistics or ESMFold2 co-folding
+  ([미확인]); independent biological replicates (five models per job share one seed).
+  No wet-lab data; not peer reviewed.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-27
+license: CC-BY-4.0
+keywords:
+  - Claude Conjecture 170
+  - jelly-roll socket
+  - strand complementation
+  - IFxDGFE tag
+  - VFADGFEGDAAVP
+  - Aquimonas voraii
+  - A0A1G6YD17
+  - Ahniella affigens
+  - Chiayiivirga flava
+  - DUF4189
+  - dockerin
+  - AlphaFold Server
+  - AlphaFold 3
+  - composition-matched shuffle
+  - pocket overlap
+  - ipTM
+  - PAE
+  - pLDDT
+# v1.0.0 — local preprint package (publish/socket170-jelly-roll-audit/), 2026-12-27 — no DOI assigned (not deposited)
+# Related records: Claude Conjecture #170 https://conjectures.claude.com/genome-gazing/170
+references:
+  - type: article
+    title: "Claude Conjectures — Conjecture #170: A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins (Version 3, 2026-12-17)"
+    authors:
+      - name: "Anthropic"
+    year: 2026
+    url: "https://conjectures.claude.com/genome-gazing/170"
+  - type: dataset
+    title: "UniProtKB records A0A1G6YD17, A0A1G6VLS4, A0A7W8FZL3, A0A7C5G353, D9PLQ0, A0A0Q9L7W7, A0A357KMR9"
+    authors:
+      - name: "UniProt Consortium"
+    year: 2026
+    url: "https://www.uniprot.org/"
+  - type: dataset
+    title: "AlphaFold DB v6 models AF-A0A1G6YD17-F1-model_v6.cif and five further citation accessions"
+    authors:
+      - name: "DeepMind / EMBL-EBI"
+    year: 2026
+    url: "https://alphafold.ebi.ac.uk/"
+  - type: dataset
+    title: "NCBI RefSeq genomes GCF_003015185.1 (Ahniella affigens), GCF_900101825.1 (Aquimonas voraii), GCF_014202825.1 (Chiayiivirga flava)"
+    authors:
+      - name: "NCBI RefSeq"
+    year: 2026
+    url: "https://www.ncbi.nlm.nih.gov/refseq/"

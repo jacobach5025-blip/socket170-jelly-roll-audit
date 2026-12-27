@@ -1,0 +1,26 @@
+[
+ {
+  "name": "socket170_A0A1G6YD17_mature_native",
+  "modelSeeds": [
+   "17002"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "EACNKNAWLGNQAAAAGALASGPELPAGNTNKIPRYSGKCAVKTSAGQFVTDNTPSAEATYRARFYVYTSTTGKFFTATASDDSAGAEIVGVSFDGSAFNFSGPSGLSGSAPAVPNRWYSIEILHQSGGAFSASVQGANATTASTVTGTSATGSVGSAAIGFIGAGSGSFVLDEFESTRSATTAIGRKCRGNANGTDTIISLADRIQIGNEINGAVTGTGVAIGQPDFNEDGIVSLADRTLVAQIISSNQGGTFCGGVN",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "VFADGFEGDAAVP",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]

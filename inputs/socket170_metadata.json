@@ -1,0 +1,133 @@
+{
+  "conjecture": 170,
+  "primary_socket": {
+    "uniprot": "A0A1G6YD17",
+    "refseq": "WP_143006680.1",
+    "organism": "Aquimonas voraii (taxid 265719)",
+    "length_aa": 281,
+    "signal_peptide_1based": [
+      1,
+      22
+    ],
+    "mature_1based": [
+      23,
+      281
+    ],
+    "mature_length_aa": 259,
+    "sha256_full": "d9d78f9dac52afc1711f99b20e760330636637eddad6c02a6d7f057ffe6d2227",
+    "sha256_mature": "1014bfce3ec0c9bf5e90279fb024b524b6fc249895a0ccc84c408a5d5f2bca0f",
+    "alphafold_db": "AF-A0A1G6YD17-F1-model_v6.cif"
+  },
+  "donor_tag": {
+    "uniprot": "A0A1G6VLS4",
+    "refseq": "WP_091241287.1",
+    "organism": "Aquimonas voraii (same genome as socket)",
+    "protein_length_aa": 170,
+    "signal_peptide_1based": [
+      1,
+      23
+    ],
+    "protein_last13": "VFADGFEGDAAVP",
+    "tag_start_1based": 158,
+    "tag_end_1based": 170,
+    "tag_motif": "VFADGFE",
+    "tag_motif_count_in_genome": 9,
+    "shuffled_control": "GAVDFAPFEDGVA",
+    "shuffle_same_composition": true,
+    "shuffle_contains_motif": false
+  },
+  "ahniella_reference_operon": {
+    "genome": "GCF_003015185.1 / NZ_CP027860.1",
+    "span_1based": [
+      538902,
+      542286
+    ],
+    "genes": [
+      {
+        "locus_tag": "C7S18_RS01940",
+        "protein_id": "WP_146151713.1",
+        "coords_1based": [
+          538902,
+          539768
+        ],
+        "strand": "+",
+        "length_aa": 288,
+        "product": "dockerin type I domain-containing protein"
+      },
+      {
+        "locus_tag": "C7S18_RS01945",
+        "protein_id": "WP_106889956.1",
+        "coords_1based": [
+          539786,
+          540223
+        ],
+        "strand": "+",
+        "length_aa": 145,
+        "product": "DUF4189 domain-containing protein"
+      },
+      {
+        "locus_tag": "C7S18_RS01950",
+        "protein_id": "WP_106889957.1",
+        "coords_1based": [
+          540241,
+          542286
+        ],
+        "strand": "+",
+        "length_aa": 681,
+        "product": "ASH domain-containing protein"
+      }
+    ],
+    "donors": [
+      {
+        "protein_id": "WP_106889764.1",
+        "uniprot": "A0A2P1PLW5",
+        "length_aa": 679,
+        "signal_1based": [
+          1,
+          21
+        ],
+        "last13": "LDDDNRIFIDGFE",
+        "last7": "IFIDGFE"
+      },
+      {
+        "protein_id": "WP_106890183.1",
+        "uniprot": "A0A2P1PN23",
+        "length_aa": 1207,
+        "signal_1based": [
+          1,
+          32
+        ],
+        "last13": "VFRDGFEAPPQPP"
+      }
+    ]
+  },
+  "af3_inputs": [
+    {
+      "file": "af3_170_A0A1G6YD17_full_native.json",
+      "job_name": "socket170_A0A1G6YD17_full_native",
+      "seed": "17001",
+      "chain_lengths": [
+        281,
+        13
+      ]
+    },
+    {
+      "file": "af3_170_A0A1G6YD17_mature_native.json",
+      "job_name": "socket170_A0A1G6YD17_mature_native",
+      "seed": "17002",
+      "chain_lengths": [
+        259,
+        13
+      ]
+    },
+    {
+      "file": "af3_170_A0A1G6YD17_mature_shuffled.json",
+      "job_name": "socket170_A0A1G6YD17_mature_shuffled",
+      "seed": "17003",
+      "chain_lengths": [
+        259,
+        13
+      ]
+    }
+  ]
+}
